@@ -3,6 +3,25 @@ title: CSRD Reporting Transformation
 clientLabel: Global Postal & Logistics Group
 sector: Postal & Logistics
 order: 1
+preview:
+  value: '31'
+  label: reporting entities / 30+ countries
+  facts:
+  - 11-person team led in Belgium
+  - 100+ international stakeholders
+story:
+  challenge: Coordinate consistent ESRS reporting across countries and functions, with clear ESG data ownership and evidence ready for external limited assurance.
+  actions:
+  - title: Workstream leadership
+    description: Led the 12-month ESG reporting workstream, establishing ownership, governance and delivery routines.
+  - title: Reporting discipline
+    description: Standardised templates, entity guidance and audit-evidence processes to strengthen consistency and traceability.
+  - title: Reporting application
+    description: Co-built with the client’s local IT team, linking ESRS requirements to reporting datapoints and supporting reporting across all datapoints.
+  outcome:
+    value: ~200-page
+    label: sustainability report
+    note: Successfully passed external limited assurance.
 tags:
 - Programme Leadership
 - CSRD

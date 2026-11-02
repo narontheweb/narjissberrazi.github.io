@@ -1,0 +1,37 @@
+---
+interface Props {
+  composition: 'international' | 'priorities' | 'roadmap';
+  preview: {value:string;label:string};
+}
+const { composition, preview } = Astro.props;
+// Counted reporting/issue/domain schematics. Positions are not geography or actual reporting lines.
+const entityNodes = Array.from({length:31},(_,i)=>{
+  const angle=(i/31)*Math.PI*2-Math.PI/2;
+  return {x:220+190*Math.cos(angle),y:168+132*Math.sin(angle),innerX:220+116*Math.cos(angle),innerY:168+116*Math.sin(angle)};
+});
+const issues = Array.from({length:300},(_,i)=>({x:68+(i%20)*16,y:148+Math.floor(i/20)*8,prioritised:i<40}));
+const domains = Array.from({length:8},(_,i)=>68+i*(304/7));
+---
+<div class:list={['project-visual',`project-visual--${composition}`]}>
+  {composition==='international' && <>
+    <svg class="reporting-network" viewBox="0 0 440 340" aria-hidden="true" focusable="false">
+      {entityNodes.map(node=><line x1={node.innerX} y1={node.innerY} x2={node.x} y2={node.y} class="network-link" />)}
+      <circle cx="220" cy="168" r="116" class="coordination-hub" />
+      {entityNodes.map(node=><circle cx={node.x} cy={node.y} r="4" class="entity-node" />)}
+    </svg>
+    <div class="project-result"><strong class="result-value">{preview.value}</strong><span class="result-label">{preview.label}</span></div>
+  </>}
+  {composition==='priorities' && <>
+    <div class="project-result"><strong class="result-value">{preview.value}</strong><span class="result-label">{preview.label}</span></div>
+    <svg class="prioritisation-graphic" viewBox="0 0 440 340" aria-hidden="true" focusable="false">
+      {issues.map(issue=><circle cx={issue.x} cy={issue.y} r="2.5" class:list={['issue-mark',{'is-prioritised':issue.prioritised}]} />)}
+      <path d="M220 272v24M68 296h304" class="governance-link" />
+      {domains.map(x=><><path d={`M${x} 296v22`} class="governance-link" /><circle cx={x} cy="322" r="5" class="domain-node" /></>)}
+    </svg>
+  </>}
+  {composition==='roadmap' && <>
+    <ol class="strategy-steps" aria-label="Strategy to governance to roadmap">
+      <li>Strategy</li><li>Governance</li><li class="project-result"><strong class="result-value">{preview.value}</strong><span class="result-label">{preview.label}</span></li>
+    </ol>
+  </>}
+</div>

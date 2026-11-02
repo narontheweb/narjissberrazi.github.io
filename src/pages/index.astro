@@ -26,15 +26,15 @@ const experience = (await getCollection('experience')).sort((a,b) => a.data.orde
   </section>
   <section class="work-section" id="work" aria-labelledby="work-heading">
     <div class="container section">
-      <div class="section-heading work-heading"><div><p class="eyebrow">01 / Selected work</p><h2 id="work-heading" tabindex="-1">{profile.workHeadline}</h2></div><p class="section-intro">{profile.workIntro}</p></div>
+      <div class="section-heading work-heading"><h2 id="work-heading" tabindex="-1">{profile.workHeadline}</h2></div>
       <div class="work-list">
-        {cases.map((item,i) => <ProjectCard entry={item} index={i} />)}
+        {cases.map(item => <ProjectCard entry={item} />)}
       </div>
     </div>
   </section>
   <section class="expertise-section" id="core-expertise" aria-labelledby="expertise-heading"><div class="section container expertise">
-    <div class="section-heading"><p class="eyebrow">02 / Core expertise</p><h2 id="expertise-heading">{profile.expertiseHeadline}</h2><p class="section-intro">{profile.expertiseIntro}</p></div>
-    <div class="expertise-grid">{profile.expertise.map((item,i) => <article><span class="item-number">0{i+1}</span><h3>{item.title}</h3><p>{item.text}</p></article>)}</div>
+    <div class="section-heading"><h2 id="expertise-heading">{profile.expertiseHeadline}</h2></div>
+    <div class="expertise-grid">{profile.expertise.map(item => <article><h3>{item.title}</h3><p>{item.text}</p></article>)}</div>
   </div></section>
   <section class="foundation-section" id="broader-experience" aria-labelledby="breadth-heading"><div class="section container breadth">
     <div class="section-heading"><p class="eyebrow">03 / Broader experience</p><h2 id="breadth-heading">{profile.experienceHeadline}</h2><p class="section-intro">{profile.experienceIntro}</p></div>

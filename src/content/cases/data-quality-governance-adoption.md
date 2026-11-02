@@ -3,6 +3,28 @@ title: Data Quality, Governance & Regulatory Transformation
 clientLabel: Belgian Bank
 sector: Banking & Financial Services
 order: 2
+preview:
+  value: '40'
+  label: of ~300 DQ issues prioritised
+  facts:
+  - 8 data domains
+  - 90 governance-role users trained
+story:
+  challenge: An ECB/NBB-supervised bank needed to operationalise BCBS 239 / RDARR expectations. A core team of 7 worked over approximately 8 months, with the engagement ongoing.
+  actions:
+  - title: Prioritisation & impact sizing
+    description: Used an 80/20 approach and quantitative impact sizing to focus remediation effort.
+  - title: Governance & adoption
+    description: Designed governance councils, accountability and a Jira issue process; operationalised Collibra workflows and led training for Data Owners, Stewards and Custodians.
+  - title: Senior reporting
+    description: Reported Data Quality KPIs monthly to the Data Board and Audit Committee.
+  outcome:
+    value: ~€11M
+    label: Estimated combined annualised impact
+    note: Simulated from employee time savings and avoided regulatory fines across the 40 prioritised issues.
+    secondary:
+      lead: Approximately half
+      detail: of the prioritised issues have been resolved.
 tags:
 - Data Governance
 - Data Quality

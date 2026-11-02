@@ -3,6 +3,25 @@ title: AI Strategy, Governance & Transformation
 clientLabel: Flemish Public Organisation
 sector: Public Sector
 order: 3
+preview:
+  value: 2-year
+  label: roadmap
+  facts:
+  - 10 AI use cases prioritised
+  - 12-person AI working group
+story:
+  preserveIntroduction: true
+  actions:
+  - title: Governance design
+    description: Defined roles, councils, decision rights and escalation paths.
+  - title: Prioritisation & alignment
+    description: Assessed and prioritised use cases using a value, feasibility, risk and readiness matrix; chaired and now facilitate the cross-functional working group across management, business and IT.
+  - title: Capability building
+    description: Designed the four-part mandatory AI programme covering AI fundamentals, AI fluency, Microsoft Copilot and Copilot Studio.
+  outcome:
+    value: ~300
+    label: office-based employees in the mandatory AI learning rollout
+    note: Rollout is ongoing.
 tags:
 - AI Strategy
 - Target Operating Model
