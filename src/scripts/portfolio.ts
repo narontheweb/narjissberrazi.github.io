@@ -106,6 +106,29 @@ function toggleCase(clicked: HTMLButtonElement) {
 caseButtons.forEach(button => button.addEventListener('click', () => toggleCase(button)));
 window.addEventListener('resize', () => settleAccordion?.());
 
+// Reveal the linked case and position it after the accordion has settled.
+function revealProject(hash: string) {
+  const match = cases.find(({panel}) => hash === '#case-title-' + panel.id.slice('case-'.length));
+  if (!match) return;
+  settleAccordion?.();
+  if (match.panel.hidden) {
+    toggleCase(match.button);
+    settleAccordion?.();
+  }
+  match.button.focus({preventScroll: true});
+  document.getElementById(hash.slice(1))?.scrollIntoView({behavior: 'instant', block: 'start'});
+}
+document.querySelectorAll<HTMLAnchorElement>('.project-link').forEach(link => {
+  link.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    revealProject(link.hash);
+  });
+});
+window.addEventListener('hashchange', () => revealProject(location.hash));
+revealProject(location.hash);
+
 const revealTargets = [...document.querySelectorAll<HTMLElement>('.section-heading, .case-row, .experience-entry, .credentials')];
 let revealObserver: IntersectionObserver | undefined;
 if (!motionPreference.matches && 'IntersectionObserver' in window) {

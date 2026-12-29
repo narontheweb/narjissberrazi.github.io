@@ -8,36 +8,42 @@
   "linkedin": "https://www.linkedin.com/in/narjiss-berrazi-332657196/",
   "cv": "/cv/Narjiss_Berrazi_CV.pdf",
   "portrait": "/images/narjiss-berrazi-headshot",
-  "proof": [
-    "Technology Strategy",
-    "Data & AI Transformation",
-    "Governance & Operating Models",
-    "Transformation Delivery"
-  ],
   "expertise": [
     {
       "title": "Technology & AI Strategy",
-      "text": "Develop technology strategies, assess opportunities and translate business priorities into actionable roadmaps."
+      "text": "Develop technology strategies, assess opportunities and translate business priorities into actionable roadmaps.",
+      "project": "ai-governance-transformation",
+      "example": "AI strategy and roadmap"
     },
     {
       "title": "Technology Assessment & Selection",
-      "text": "Evaluate digital solutions against business, technical, regulatory and financial requirements."
+      "text": "Evaluate digital solutions against business, technical, regulatory and financial requirements.",
+      "project": "csrd-transformation",
+      "example": "ESG platform selection"
     },
     {
       "title": "Business Value & Investment Analysis",
-      "text": "Assess potential returns, estimate costs and prioritise initiatives based on business value and feasibility."
+      "text": "Assess potential returns, estimate costs and prioritise initiatives based on business value and feasibility.",
+      "project": "data-quality-governance-adoption",
+      "example": "Data quality impact analysis"
     },
     {
       "title": "Governance & Operating Models",
-      "text": "Design organisational structures, governance mechanisms, responsibilities and decision rights."
+      "text": "Design organisational structures, governance mechanisms, responsibilities and decision rights.",
+      "project": "data-quality-governance-adoption",
+      "example": "Banking data governance"
     },
     {
       "title": "Project & Transformation Delivery",
-      "text": "Lead multidisciplinary teams, plan resources and manage delivery through structured and agile approaches."
+      "text": "Lead multidisciplinary teams, plan resources and manage delivery through structured and agile approaches.",
+      "project": "csrd-transformation",
+      "example": "ESG project delivery"
     },
     {
       "title": "Executive Advisory & Change",
-      "text": "Present recommendations to C-level stakeholders and support organisational alignment, capability building and adoption."
+      "text": "Present recommendations to C-level stakeholders and support organisational alignment, capability building and adoption.",
+      "project": "ai-governance-transformation",
+      "example": "AI investment and adoption"
     }
   ],
   "experienceIntro": "My transformation work is supported by hands-on experience across data platforms, data modelling, analytics, reporting and user enablement — giving me the practical understanding to translate between business needs and technical delivery.",
@@ -48,11 +54,7 @@
       "institution": "KU Leuven",
       "degree": "Master of Science in Business Administration",
       "major": "Major: Data & Information Management",
-      "distinction": "Graduated with distinction"
-    },
-    {
-      "institution": "KU Leuven",
-      "degree": "Bridging Programme in Business Engineering"
+      "additional": "Bridging Programme in Business Engineering"
     },
     {
       "institution": "Artevelde University of Applied Sciences",
@@ -60,22 +62,33 @@
     },
     {
       "institution": "University of Cape Town",
-      "degree": "Summer School — Entrepreneurship & Innovation in Emerging Markets, 2020",
+      "degree": "Summer School — Entrepreneurship & Innovation in Emerging Markets",
       "distinction": "Most Influential Speaker of the Bootcamp"
     }
   ],
   "certifications": [
     "Microsoft AB-731 — AI Transformation Leader",
-    "Microsoft PL-300",
+    "Microsoft PL-300 — Power BI Data Analyst",
     "Collibra Data Steward",
     "PRINCE2 Practitioner"
   ],
-  "firmContributions": {
-    "organisation": "KPMG Belgium — AI Driven Advancement (AIDA)",
-    "role": "Change & Adoption Specialist",
-    "description": "Drive change and communication for KPMG Advisory’s firm-wide AI adoption programme across ~400 colleagues, connecting AI Ambassadors, AIDA delegates and the Head of Advisory across governance, communities and capability building.",
-    "coaching": "Coach two junior consultants per year."
-  },
+  "firmContributions": [
+    {
+      "role": "Change & Adoption Specialist · AI Driven Advancement (AIDA)",
+      "since": "2025",
+      "description": "I lead communications and support AI adoption for around 400 colleagues in Advisory. I bring AI Ambassadors, AIDA delegates and the Head of Advisory together to coordinate governance, learning and peer support."
+    },
+    {
+      "role": "Foundations Cluster Lead",
+      "since": "2026",
+      "description": "I lead training and development for all junior consultants in Lighthouse and coach two consultants individually each year."
+    },
+    {
+      "role": "HR Coordinator",
+      "since": "2026",
+      "description": "I work with senior leadership to identify workforce priorities and develop initiatives in recruitment, employee engagement and talent development."
+    }
+  ],
   "languages": {
     "fluent": [
       "Dutch",
@@ -87,9 +100,9 @@
       "German"
     ]
   },
-  "expertiseHeadline": "From strategy to implementation and adoption.",
+  "expertiseHeadline": "Core Expertise",
   "expertiseIntro": "Six complementary capabilities I bring to complex Data & AI transformations.",
-  "workHeadline": "Data & AI transformation in practice",
+  "workHeadline": "Selected Project Experience",
   "workIntro": "A selection of projects showing how I work across Data & AI, governance, implementation, business analysis, communication, change and adoption.",
   "experienceHeadline": "Broader Data & Analytics Experience",
   "description": "Data & AI strategy, transformation, Target Operating Model design, governance and change & adoption. Explore Narjiss Berrazi’s consulting experience at KPMG.",

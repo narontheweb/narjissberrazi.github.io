@@ -1,5 +1,5 @@
 ---
-title: International ESG Technology Transformation
+title: Unifying ESG reporting across 30+ countries
 clientLabel: Global Postal & Logistics Group
 sector: Postal & Logistics
 order: 2
@@ -7,8 +7,8 @@ preview:
   value: '31'
   label: reporting entities
   facts:
-  - 30+ countries
-  - 100+ stakeholders
+  - Led an 11-person team and coordinated more than 100 stakeholders.
+  - Assessed three platforms and co-developed the reporting application with local IT.
 story:
   challenge: Establish a scalable and auditable ESG reporting process across an international group, combining regulatory requirements, technology selection and coordinated implementation across legal entities.
   actions:

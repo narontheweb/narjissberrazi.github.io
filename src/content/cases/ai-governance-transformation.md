@@ -1,14 +1,14 @@
 ---
-title: AI Strategy & Operating Model
+title: Developing an AI strategy and operating model
 clientLabel: Flemish Public Organisation
 sector: Public Sector
 order: 1
 preview:
   value: 2-year
-  label: funded roadmap
+  label: funded AI roadmap
   facts:
-  - 10 prioritised AI use cases
-  - 1,200 employees
+  - Prioritised 10 AI use cases for an organisation of 1,200 employees.
+  - Designed a mandatory AI literacy programme for around 300 office-based employees.
 story:
   preserveIntroduction: true
   actions:

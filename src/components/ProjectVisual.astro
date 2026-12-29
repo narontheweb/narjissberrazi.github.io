@@ -5,11 +5,6 @@ interface Props {
   preview: {value:string;label:string};
 }
 const { composition, preview, evaluation } = Astro.props;
-// Counted reporting/issue/domain schematics. Positions are not geography or actual reporting lines.
-const entityNodes = Array.from({length:31},(_,i)=>{
-  const angle=(i/31)*Math.PI*2-Math.PI/2;
-  return {x:220+190*Math.cos(angle),y:168+132*Math.sin(angle),innerX:220+116*Math.cos(angle),innerY:168+116*Math.sin(angle)};
-});
 const issues = Array.from({length:300},(_,i)=>({
   x:220+((i%20)-9.5)*(17-Math.floor(i/20)*.77),
   y:120+Math.floor(i/20)*8,
@@ -41,12 +36,11 @@ const domains = Array.from({length:8},(_,i)=>68+i*(304/7));
 ) : (
 <div class:list={['project-visual',`project-visual--${composition}`]}>
   {composition==='international' && <>
-    <svg class="reporting-network" viewBox="0 0 440 340" aria-hidden="true" focusable="false">
-      {entityNodes.map(node=><line x1={node.innerX} y1={node.innerY} x2={node.x} y2={node.y} class="network-link" />)}
-      <circle cx="220" cy="168" r="116" class="coordination-hub" />
-      {entityNodes.map(node=><circle cx={node.x} cy={node.y} r="4" class="entity-node" />)}
-    </svg>
-    <div class="project-result"><strong class="result-value">{preview.value}</strong><span class="result-label">{preview.label}</span></div>
+    <ol class="reporting-flow" aria-label="ESG reporting outcome">
+      <li><strong>{preview.value}</strong> {preview.label}</li>
+      <li>One consolidated sustainability report</li>
+      <li>Passed external limited assurance</li>
+    </ol>
   </>}
   {composition==='priorities' && <>
     <div class="project-result"><strong class="result-value">{preview.value}</strong><span class="result-label">{preview.label}</span></div>
@@ -60,8 +54,8 @@ const domains = Array.from({length:8},(_,i)=>68+i*(304/7));
     </svg>
   </>}
   {composition==='roadmap' && <>
-    <ol class="strategy-steps" aria-label="Strategy to governance to roadmap">
-      <li>Strategy</li><li>Governance</li><li class="project-result"><strong class="result-value">{preview.value}</strong><span class="result-label">{preview.label}</span></li>
+    <ol class="strategy-steps" aria-label="From generative AI use to a funded roadmap">
+      <li>The rise of generative AI</li><li>AI risks called for clear governance.</li><li class="project-result"><strong class="result-value">{preview.value}</strong><span class="result-label">{preview.label}</span></li>
     </ol>
   </>}
 </div>

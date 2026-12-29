@@ -2,7 +2,6 @@
 .hero h1{font-size:clamp(42px,4.5vw,64px);line-height:1.08;letter-spacing:-.05em;text-wrap:balance}
 .hero-description{max-width:61ch}
 .hero .portrait picture{border-radius:24px}
-.proof>div{border-left:0}
 
 .work-section{background:var(--paper)}
 .work-list{display:grid;gap:32px}
@@ -21,19 +20,15 @@
 .project-composition{grid-column:2;grid-row:1/span 2;min-width:0;padding:24px 28px 90px;background:var(--art-surface);overflow:hidden}
 .project-visual{position:relative;width:100%;max-width:460px;height:320px;margin-inline:auto}
 .project-visual svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.network-link,.governance-link{fill:none;stroke:var(--line);stroke-width:1.2}
-.coordination-hub{fill:var(--art-surface);stroke:var(--line);stroke-width:1.2}
-.entity-node{fill:var(--blue)}
+.governance-link{fill:none;stroke:var(--line);stroke-width:1.2}
 .issue-mark{fill:var(--line)}
 .issue-mark.is-prioritised,.domain-node{fill:var(--blue)}
 .project-result{position:relative;display:flex;flex-direction:column;gap:8px;color:var(--navy)}
 .result-value{font-size:96px;line-height:.95;letter-spacing:-.075em;font-weight:500}
 .result-label{font-size:17px;font-weight:600;line-height:1.45;letter-spacing:-.015em}
-.project-visual--international .project-result{position:absolute;inset:0;align-items:center;justify-content:center;text-align:center}
-.project-visual--international .result-label{max-width:185px}
 .project-visual--priorities .project-result{position:absolute;inset:6px 26px auto;flex-direction:row;align-items:center;gap:20px}
 .project-visual--priorities .result-label{max-width:21ch}
-.strategy-steps{position:relative;display:grid;grid-template-rows:54px 54px 1fr;gap:24px;height:100%;list-style:none;padding:20px 24px;margin:0;color:var(--paper)}
+.strategy-steps{position:relative;display:grid;grid-template-rows:auto auto 1fr;gap:24px;height:100%;list-style:none;padding:20px 14px;margin:0;color:var(--paper)}
 .strategy-steps>li{position:relative;padding-left:34px;font-size:18px;line-height:1.5}
 .strategy-steps>li::before{content:'';position:absolute;left:0;top:8px;width:10px;height:10px;border-radius:50%;background:var(--paper)}
 .strategy-steps>li:not(:last-child)::after{content:'';position:absolute;left:4px;top:18px;width:1px;height:calc(100% + 16px);background:var(--blue)}
@@ -109,10 +104,8 @@
  .project-facts{margin:22px 22px 100px}
  .result-value{font-size:76px}
  .result-label{font-size:16px}
- .project-visual--international .project-result{gap:6px}
- .project-visual--international .result-label{max-width:170px}
  .project-visual--priorities .project-result{inset:10px 12px auto;gap:14px}
- .strategy-steps{grid-template-rows:46px 46px 1fr;padding-inline:16px}
+ .strategy-steps{padding-inline:6px}
  .strategy-steps>.project-result::before{top:28px}
  .strategy-steps>li:nth-child(2)::after{height:calc(100% + 39px)}
  .strategy-steps .result-value{font-size:60px}
@@ -148,4 +141,25 @@
  .case-story h4{break-after:avoid}
  .story-actions>div{break-inside:avoid}
  .expertise.section{padding-block:24px}
+}
+
+.work-section>.section{border-top:1px solid var(--line);padding-top:48px}
+.project-heading h3{scroll-margin-top:var(--header-height,90px)}
+.project-link{display:inline-block;margin-top:16px;color:var(--blue);font-size:15px;line-height:1.55;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.project-link:hover{color:var(--navy)}
+.reporting-flow{display:grid;align-content:center;height:100%;max-width:340px;margin:auto;padding:0;list-style:none;color:var(--navy);font-size:18px;line-height:1.4;text-align:center}
+.reporting-flow strong{display:block;font-size:64px;line-height:1;letter-spacing:-.05em;font-weight:500}
+.reporting-flow li+li::before{content:'↓';display:block;color:var(--blue);margin:7px 0}
+.reporting-flow li:last-child{font-weight:700}
+.education-entry .additional-degree{display:block;margin-top:14px}
+.technical-skills h4{margin:28px 0 12px}
+.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.roles article{border-top:1px solid var(--line);padding-top:16px}
+.roles h4,.technical-skills h4{font-size:17px;line-height:1.45}
+.roles .role-period{color:var(--muted);font-size:14px;margin-top:6px}
+@media(max-width:850px){.roles{grid-template-columns:1fr;gap:22px}}
+@media(max-width:540px){
+ .strategy-steps>li,.reporting-flow{font-size:16px}
+ .project-visual--roadmap,.project-visual--international{height:auto;min-height:260px;display:grid;align-content:center}
+ .reporting-flow{padding-block:14px}
 }

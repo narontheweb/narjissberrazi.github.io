@@ -1,5 +1,5 @@
 ---
-title: Data Quality & Governance Transformation
+title: Prioritising data quality issues by business impact
 clientLabel: Belgian Bank
 sector: Banking & Financial Services
 order: 3
@@ -7,8 +7,8 @@ preview:
   value: ~€11M
   label: estimated annualised impact
   facts:
-  - 40 prioritised issues
-  - 8 data domains
+  - Prioritised 40 of roughly 300 issues across 8 data domains by estimating their financial impact.
+  - The bank has resolved about half of those 40 issues.
 story:
   challenge: Operationalise BCBS 239 and RDARR expectations by strengthening data quality, accountability and remediation processes across eight data domains.
   actions:
