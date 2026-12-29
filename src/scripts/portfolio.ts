@@ -209,3 +209,40 @@ preview.addEventListener('close', () => {
   previewImage.remove();
   previewImage.removeAttribute('src');
 });
+
+// Keep the actual figure in the accessibility tree throughout the count.
+if (!motionPreference.matches && 'IntersectionObserver' in window) {
+  const counters = new IntersectionObserver(entries => {
+    for (const {target, isIntersecting} of entries) {
+      if (!isIntersecting) continue;
+      counters.unobserve(target);
+      const original = target.textContent ?? '';
+      const digits = original.match(/\d+/)?.[0];
+      if (!digits || motionPreference.matches) continue;
+      const final = Number(digits);
+      const accessible = document.createElement('span');
+      accessible.className = 'sr-only';
+      accessible.textContent = original;
+      const visual = document.createElement('span');
+      visual.setAttribute('aria-hidden', 'true');
+      visual.textContent = original;
+      target.replaceChildren(accessible, visual);
+      visual.style.display = 'inline-block';
+      visual.style.minWidth = visual.getBoundingClientRect().width + 'px';
+      const start = performance.now();
+      function count(now: number) {
+        const progress = Math.max(0, Math.min(1, (now - start) / 950));
+        if (progress === 1 || motionPreference.matches || document.hidden) {
+          target.textContent = original;
+          return;
+        }
+        const value = Math.round(final * (1 - (1 - progress) ** 2));
+        visual.textContent = original.replace(/\d+/, String(value));
+        requestAnimationFrame(count);
+      }
+      requestAnimationFrame(count);
+    }
+  }, {threshold: 0.6});
+  document.querySelectorAll('.project-visual .result-value, .reporting-flow strong').forEach(el => counters.observe(el));
+  motionPreference.addEventListener('change', () => counters.disconnect(), {once: true});
+}
