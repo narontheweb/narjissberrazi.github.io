@@ -1,46 +1,64 @@
-/* The work list keeps its original palette and project layouts. */
+/* Shared colour palette for the portfolio and its project illustrations. */
 @media screen {
   body, .work-section, .foundation-section, .site-footer { background: white }
-  .site-header, .hero, .expertise-section, .foundation-section, .credentials-section, .site-footer {
-    --ink: #101927;
-    --muted: #47556a;
-    --blue: #104fd8;
-    --line: #dce4ef;
-    color: var(--ink);
+  :root {
+    --navy: #401b39;
+    --paper: #fff;
+    --surface: #fff0e8;
+    --coral: #ffad8b;
+    --ink: #251b24;
+    --muted: #5e525b;
+    --blue: #803052;
+    --line: #e9dde2;
   }
-  .site-header { background: rgb(255 255 255 / 92%); backdrop-filter: blur(18px); border-color: #e8edf5 }
+  body { color: var(--ink) }
+  .project-card--roadmap { --art-surface: linear-gradient(135deg,#35132f,#722b4e) }
+  .project-card--international { --art-surface: linear-gradient(135deg,#fff1e8,#ffd5bf) }
+  .project-card--priorities { --card-surface: white; --art-surface: linear-gradient(135deg,#faf1f6,#eedce9) }
+  .project-heading .case-client { color: var(--blue); font-weight: 650 }
+  .strategy-steps .result-value { color: var(--coral) }
+  .strategy-steps>li::before, .strategy-steps>li:not(:last-child)::after { background: var(--coral) }
+  .reporting-flow strong, .reporting-flow li+li::before { color: #962e28 }
+  .prioritisation-graphic { --line: #bda0b3; --blue: #852446 }
+  .project-card--roadmap .project-arrow { background: var(--coral); border-color: var(--coral); color: var(--navy) }
+  .project-card:has(.project-trigger[aria-expanded="true"]) { border-color: #b16888 }
+  .project-card .story-outcome .outcome-metric { color: #932e50 }
+  .project-card .case-story { border-top: 1px solid var(--line) }
+  .project-card .project-trigger:hover .project-arrow { background: #94334d; border-color: white; color: white;
+  }
+  .site-header { background: rgb(255 255 255 / 92%); backdrop-filter: blur(18px); border-color: #f2e9ed }
   .brand { gap: 10px; letter-spacing: -.035em; font-weight: 750 }
   .brand::before {
     content: ''; width: 21px; height: 21px; border-radius: 50% 50% 50% 12%;
-    background: linear-gradient(135deg,#12ccbd 5%,#1254ea 75%);
+    background: linear-gradient(135deg,#ff906a 5%,#76204a 75%);
   }
   .hero { padding-block: clamp(42px,6vw,88px); position: relative; isolation: isolate }
   .hero h1 { font-weight: 650; letter-spacing: -.058em; line-height: 1.07 }
-  .hero h1 span { color: #1452e3 }
-  .hero .small-rule { width: 30px; height: 3px; border-radius: 3px; background: #00afa5 }
+  .hero h1 span { color: #932e50 }
+  .hero .small-rule { width: 30px; height: 3px; border-radius: 3px; background: #e86c53 }
   .hero .portrait { width: 94%; max-width: 470px; margin-right: 3% }
-  .hero .portrait picture { border-radius: 32px; box-shadow: 0 24px 60px -30px #00326b66 }
+  .hero .portrait picture { border-radius: 32px; box-shadow: 0 24px 60px -30px #46173266 }
   .hero .portrait::before {
     content: ''; position: absolute; inset: 3% -3% -2% 5%; border-radius: 32px;
-    background: linear-gradient(155deg,#00d3bf 10%,#1252ef 80%); transform: rotate(4deg); z-index: -1;
+    background: linear-gradient(155deg,#ff936b 10%,#782248 80%); transform: rotate(4deg); z-index: -1;
   }
   .hero-actions .button, .contact-inner .button {
     border-radius: 40px; padding: 14px 23px; font-size: 14px; justify-content: center;
     transition: background .2s, color .2s, box-shadow .2s;
   }
-  .hero .button-primary { background: #124fe0; border-color: transparent; gap: 14px }
+  .hero .button-primary { background: #612049; border-color: transparent; gap: 14px }
   .hero .button-primary::after { content: '↓'; font-size: 17px; line-height: 1 }
-  .hero .button-primary:hover { background: #0836a6; box-shadow: 0 7px 22px #104fd830 }
-  .hero .button-secondary { border-color: #bac8db }
-  .hero .button-secondary:hover { background: #f0f6ff }
-  .work-section>.section { border-color: #dce4ef }
+  .hero .button-primary:hover { background: #381530; box-shadow: 0 7px 22px #80305230 }
+  .hero .button-secondary { border-color: #d9c6d0 }
+  .hero .button-secondary:hover { background: #fff1ec }
+  .work-section>.section { border-color: #e9dde2 }
   .work-heading h2, .expertise .section-heading h2, .contact-section h2 {
     font-size: clamp(32px,3.8vw,52px); letter-spacing: -.05em; text-wrap: balance;
   }
-  .work-heading h2 { color: #101927 }
+  .work-heading h2 { color: #251b24 }
   .expertise-section {
-    background: radial-gradient(ellipse at 100% 0%, #094980 0%, transparent 58%), #071b40;
-    --muted: #d7e5fa; --line: #52698e; --blue: #66efdc; --ink: white; color: white;
+    background: radial-gradient(ellipse at 100% 0%, #77324b 0%, transparent 58%), #30162f;
+    --muted: #f7e6ed; --line: #896175; --blue: #ffbea3; --ink: white; color: white;
   }
   .expertise.section { padding-block: clamp(52px,7vw,100px) }
   .expertise .section-heading h2 { color: white }
@@ -50,22 +68,22 @@
   .expertise-grid article { display: flex; flex-direction: column; align-items: flex-start; padding-top: 24px }
   .expertise-grid h3 { font-size: 20px; font-weight: 650 }
   .expertise-grid p { margin-bottom: 22px }
-  .expertise-grid .project-link { margin-top: auto; text-decoration-color: #66efdc80 }
+  .expertise-grid .project-link { margin-top: auto; text-decoration-color: #ffbea380 }
   .expertise-grid .project-link:hover { color: white; text-decoration-color: white }
   .foundation-section .experience-client, .credentials-section .education-institution { color: var(--blue); font-weight: 650 }
-  .credentials-section { background: #f3f7fd }
-  .roles article { border-top: 2px solid #1855de }
-  .roles article:nth-child(2) { border-color: #009d94 }
-  .roles article:nth-child(3) { border-color: #7058e6 }
+  .credentials-section { background: #fbf6f5 }
+  .roles article { border-top: 2px solid #782349 }
+  .roles article:nth-child(2) { border-color: #e86c53 }
+  .roles article:nth-child(3) { border-color: #b16888 }
   /* Decorative photograph: https://images.unsplash.com/photo-1486406146926-c627a92ad1ab */
   .contact-section {
-    background: linear-gradient(90deg,#103cc8 0%,#103cc8 40%,transparent 80%),
-                url('/images/architecture.jpg') right center / 64% auto no-repeat, #103cc8;
+    background: linear-gradient(90deg,#542044 0%,#542044 40%,transparent 80%),
+                url('/images/architecture.jpg') right center / 64% auto no-repeat, #542044;
   }
   .contact-inner { display: flex; flex-direction: column; align-items: flex-start; padding-block: clamp(64px,8vw,120px); gap: 32px }
   .contact-inner h2 { max-width: 17ch }
-  .contact-inner>.button { margin: 0; background: white; color: #102453; gap: 18px }
-  .contact-inner>.button:hover { background: #a7fff0 }
+  .contact-inner>.button { margin: 0; background: white; color: #421d3d; gap: 18px }
+  .contact-inner>.button:hover { background: #ffe4d6 }
   .contact-inner>.button:focus-visible { outline-color: white }
   @media(max-width:850px) {
     .hero .portrait { width: min(91%, 390px); justify-self: center; margin: 0 3% 12px 0 }
@@ -73,7 +91,7 @@
     .contact-inner h2 { max-width: 14ch }
   }
   @media(max-width:600px) {
-    .contact-section { background-image: linear-gradient(90deg,#062782f5,#05205c99),url('/images/architecture.jpg') }
+    .contact-section { background-image: linear-gradient(90deg,#36132ff5,#38142d99),url('/images/architecture.jpg') }
     .hero-actions .button { padding: 13px 15px; gap: 8px; font-size: 13px }
   }
   @media(max-width:400px) {
