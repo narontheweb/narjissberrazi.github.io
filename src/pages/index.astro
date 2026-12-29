@@ -1,4 +1,5 @@
 ---
+import Flow from '../components/Flow.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import CvLink from '../components/CvLink.astro';
 import ProjectCard from '../components/ProjectCard.astro';
@@ -11,17 +12,20 @@ const cases = (await getCollection('cases')).sort((a,b) => a.data.order-b.data.o
 const experience = (await getCollection('experience')).sort((a,b) => a.data.order-b.data.order);
 ---
 <BaseLayout>
-  <section class="hero container" id="home" aria-labelledby="hero-heading">
-    <div class="hero-copy">
-      <p class="eyebrow"><span class="small-rule" aria-hidden="true"></span>{profile.title}</p>
-      <h1 id="hero-heading">{profile.headline}</h1>
-      <p class="hero-description">{profile.hero}</p>
-      <p class="hero-description">{profile.advisory}</p>
-      <div class="hero-actions"><a class="button button-primary" href="#work">View selected work</a><CvLink class="button button-secondary" /></div>
+  <section class="hero-stage" id="home" aria-labelledby="hero-heading">
+    <Flow />
+    <div class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="small-rule" aria-hidden="true"></span>{profile.title}</p>
+        <h1 id="hero-heading">{profile.headline}</h1>
+        <p class="hero-description">{profile.hero}</p>
+        <p class="hero-description">{profile.advisory}</p>
+        <div class="hero-actions"><a class="button button-primary" href="#work">View selected work</a><CvLink class="button button-secondary" /></div>
+      </div>
+      <figure class="portrait">
+        <picture><source srcset={`${profile.portrait}.avif`} type="image/avif" /><source srcset={`${profile.portrait}.webp`} type="image/webp" /><img src={`${profile.portrait}.jpeg`} alt="Narjiss Berrazi wearing a blue top in a professional portrait." width="720" height="900" fetchpriority="high" /></picture>
+      </figure>
     </div>
-    <figure class="portrait">
-      <picture><source srcset={`${profile.portrait}.avif`} type="image/avif" /><source srcset={`${profile.portrait}.webp`} type="image/webp" /><img src={`${profile.portrait}.jpeg`} alt="Narjiss Berrazi wearing a blue top in a professional portrait." width="720" height="900" fetchpriority="high" /></picture>
-    </figure>
   </section>
   <section class="work-section" id="work" aria-labelledby="work-heading">
     <div class="container section">

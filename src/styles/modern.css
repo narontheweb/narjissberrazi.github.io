@@ -2,14 +2,20 @@
   :root {
     --paper: #fff;
     --surface: #f5f5f7;
-    --ink: #1d1d1f;
+    --ink: #171721;
     --muted: #555559;
     --blue: #38383c;
-    --navy: #1d1d1f;
+    --navy: #171721;
     --line: #dedee2;
   }
   .site-header { background: rgb(255 255 255 / 92%); backdrop-filter: blur(18px); border-color: #ededed }
-  .brand { letter-spacing: -.035em; font-weight: 720 }
+  .brand { gap: 10px; letter-spacing: -.035em; font-weight: 720 }
+  .brand::before {
+    content: ''; width: 22px; height: 22px; border-radius: 50%;
+    background: radial-gradient(ellipse at 75% 15%,#ffeb89,#ff8e4a 21%,#fa5da6 42%,#443cbe 70%,#57e0df);
+  }
+  .hero-stage { isolation: isolate; position: relative }
+  .hero .small-rule { width: 42px; height: 2px; background: var(--ink) }
   .hero { padding-block: clamp(42px,6vw,88px) }
   .hero h1 { font-weight: 650; letter-spacing: -.055em; line-height: 1.07 }
   .hero .eyebrow { color: var(--muted); letter-spacing: .12em }
@@ -27,12 +33,23 @@
     font-size: clamp(32px,3.8vw,52px); letter-spacing: -.05em; text-wrap: balance;
   }
   .project-card.case-row { --card-surface: white }
-  .project-card--roadmap { --art-surface: #1d1d1f }
-  .project-card--international { --art-surface: #f5f5f7 }
-  .project-card--priorities { --art-surface: #e9ebed }
+  .project-card--roadmap { --art-surface: #151622 }
+  .project-card--international { --art-surface: linear-gradient(135deg,#fff3e0,#ffe9f4) }
+  .project-card--priorities { --art-surface: linear-gradient(135deg,#dff9f9,#eeeaff) }
   .project-heading .case-client { color: var(--muted); font-weight: 600 }
   .strategy-steps>li:not(:last-child)::after { background: #89898e }
-  .prioritisation-graphic { --line: #adb0b5; --blue: #202124 }
+  .strategy-steps>li:first-child::before { background: #67e1ea }
+  .strategy-steps>li:nth-child(2)::before { background: #ff84c7 }
+  .strategy-steps>li:last-child::before { background: #ffcb7a }
+  .reporting-flow strong { color: #ae3a58 }
+  @supports (background-clip: text) {
+    .strategy-steps .result-value {
+      background: linear-gradient(105deg,#6de1ec,#e29cff 35%,#ff948a 60%,#ffe78e 78%);
+      background-clip: text;
+      color: transparent;
+    }
+  }
+  .prioritisation-graphic { --line: #acbacd; --blue: #4843ad }
   .project-card .case-story { border-top: 1px solid var(--line) }
   .project-card .project-trigger:hover .project-arrow { background: #454549; border-color: white; color: white }
   .expertise-section { background: #171719; --muted: #d2d2d7; --line: #49494e; --blue: #f5f5f7; --ink: white; color: white }
@@ -59,6 +76,7 @@
   .contact-inner>.button:hover { background: #dedee2 }
   .contact-inner>.button:focus-visible { outline-color: white }
   @media(max-width:1000px) {
+    .hero .button-secondary { background: white }
     .hero .portrait { width: min(100%,390px); justify-self: center }
     .contact-section { background-size: cover,cover; background-position: center }
     .contact-inner h2 { max-width: 14ch }
@@ -70,4 +88,17 @@
   @media(max-width:400px) {
     .hero-actions .button { width: 100% }
   }
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  .project-composition { background-size: 130% 130%; background-position: center; transition: background-position .8s ease }
+  .project-card:is(:hover,:focus-within) .project-composition { background-position: 90% 90% }
+  .project-card:is(:hover,:focus-within) :is(.strategy-steps>li,.reporting-flow li+li)::before { animation: pulse .7s ease }
+  .project-card:is(:hover,:focus-within) li:nth-child(2)::before { animation-delay: .12s }
+  .project-card:is(:hover,:focus-within) li:nth-child(3)::before { animation-delay: .24s }
+  .project-card:is(:hover,:focus-within) .domain-node {
+    transform-box: fill-box; transform-origin: center; animation: pulse .55s ease;
+  }
+  .project-card:is(:hover,:focus-within) .domain-node:nth-of-type(even) { animation-delay: .14s }
+  @keyframes pulse { 50% { transform: scale(1.45) } }
 }

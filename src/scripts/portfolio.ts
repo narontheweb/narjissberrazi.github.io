@@ -246,3 +246,19 @@ if (!motionPreference.matches && 'IntersectionObserver' in window) {
   document.querySelectorAll('.project-visual .result-value, .reporting-flow strong').forEach(el => counters.observe(el));
   motionPreference.addEventListener('change', () => counters.disconnect(), {once: true});
 }
+
+// Let the ribbons follow a fine pointer without moving the text or portrait.
+const stage = document.querySelector<HTMLElement>('.hero-stage')!;
+const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
+function centreFlow() {
+  stage.style.removeProperty('--flow-x');
+  stage.style.removeProperty('--flow-y');
+}
+stage.addEventListener('pointermove', event => {
+  if (motionPreference.matches || !finePointer.matches || event.pointerType === 'touch') return;
+  const bounds = stage.getBoundingClientRect();
+  stage.style.setProperty('--flow-x', (event.clientX - bounds.left - bounds.width / 2) * .022 + 'px');
+  stage.style.setProperty('--flow-y', (event.clientY - bounds.top - bounds.height / 2) * .04 + 'px');
+});
+stage.addEventListener('pointerleave', centreFlow);
+motionPreference.addEventListener('change', centreFlow);
