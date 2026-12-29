@@ -3,7 +3,7 @@
   "title": "Data & AI Transformation Specialist",
   "descriptor": "Technology Strategy | Data & AI Transformation | Governance & Operating Models | Transformation Delivery",
   "headline": "Bridging business strategy and technology to deliver scalable transformation.",
-  "hero": "I'm a Data & AI Transformation Specialist at KPMG Belgium, with three years of Big Four consulting experience across banking, the public sector and international organisations.",
+  "hero": "I'm a Data & AI Transformation Specialist at KPMG Belgium with over three years of consulting experience in banking, the public sector and international logistics.",
   "email": "narjiss.berrazi@hotmail.com",
   "linkedin": "https://www.linkedin.com/in/narjiss-berrazi-332657196/",
   "cv": "/cv/Narjiss_Berrazi_CV.pdf",
@@ -46,7 +46,7 @@
       "example": "AI investment and adoption"
     }
   ],
-  "experienceIntro": "My transformation work is supported by hands-on experience across data platforms, data modelling, analytics, reporting and user enablement — giving me the practical understanding to translate between business needs and technical delivery.",
+  "experienceIntro": "My work on data models, platform migrations and reporting helps me translate business needs into requirements that IT teams can implement.",
   "cta": "Let’s talk about Data & AI transformation.",
   "disclaimer": "Client identities and confidential project information have been anonymised.",
   "education": [
@@ -105,7 +105,7 @@
   "workHeadline": "Selected Project Experience",
   "workIntro": "A selection of projects showing how I work across Data & AI, governance, implementation, business analysis, communication, change and adoption.",
   "experienceHeadline": "Broader Data & Analytics Experience",
-  "description": "Data & AI strategy, transformation, Target Operating Model design, governance and change & adoption. Explore Narjiss Berrazi’s consulting experience at KPMG.",
+  "description": "Explore Narjiss Berrazi’s consulting work at KPMG Belgium, from a funded AI roadmap to international ESG reporting and data quality in banking.",
   "technicalSkills": [
     {
       "domain": "Data & reporting",
@@ -132,5 +132,5 @@
       "scope": "Solution-level understanding."
     }
   ],
-  "advisory": "I advise organisations on technology strategy, investment decisions and operating models, translating complex business challenges into actionable roadmaps and leading their delivery across business and IT teams."
+  "advisory": "I help executives decide where to invest in technology and work with business and IT teams to put those decisions into practice. I developed a funded two-year AI roadmap and led an 11-person ESG reporting team on a project spanning 30+ countries."
 }

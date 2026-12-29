@@ -1,9 +1,9 @@
 ---
-title: Data Modelling & Architecture
+title: Data Modelling & Platform Migration
 clientLabel: Flemish Social Services Agency
 sector: Public Sector
 order: 1
-description: Supported a Databricks-enabled platform transition from the business side over approximately 6 months, gathering requirements, defining the target data model, coordinating migration and enabling 13 core-team users on Power BI.
+description: Defined business requirements and the target data model for a migration to Databricks. Helped 13 core team members adopt Power BI over six months.
 tags:
 - Requirements
 - Target Data Model

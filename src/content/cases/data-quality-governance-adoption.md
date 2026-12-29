@@ -13,11 +13,11 @@ story:
   challenge: Operationalise BCBS 239 and RDARR expectations by strengthening data quality, accountability and remediation processes across eight data domains.
   actions:
   - title: Quantitative analysis & prioritisation
-    description: Applied an 80/20 approach and quantitative impact assessment to prioritise 40 out of approximately 300 data-quality issues.
+    description: Used an 80/20 approach to focus on 40 of roughly 300 issues. Modelled the potential value of reducing manual work and avoiding regulatory fines.
   - title: Governance & implementation
-    description: Designed governance councils, accountability structures and issue-management processes. Operationalised Collibra workflows and trained 90 Data Owners, Stewards and Custodians.
+    description: Defined governance councils and responsibilities, designed a Jira process for tracking issues and implemented Collibra workflows. Trained 90 Data Owners, Stewards and Custodians.
   - title: Executive reporting
-    description: Presented data-quality KPIs and remediation progress to senior governance bodies, including the Data Board and Audit Committee, supporting oversight of the broader transformation programme.
+    description: Reported data quality KPIs and remediation progress monthly to the Data Board and Audit Committee.
   outcome:
     value: ~€11M
     label: Estimated combined annualised impact

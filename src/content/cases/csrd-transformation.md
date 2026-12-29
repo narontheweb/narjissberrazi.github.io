@@ -13,16 +13,16 @@ story:
   challenge: Establish a scalable and auditable ESG reporting process across an international group, combining regulatory requirements, technology selection and coordinated implementation across legal entities.
   actions:
   - title: Technology assessment & selection
-    description: Evaluated ESG reporting platforms through vendor demonstrations and a structured assessment covering six business and technology criteria. Ranked three shortlisted solutions and prepared a comparative assessment to support senior management's selection decision.
+    description: Assessed three shortlisted ESG platforms through vendor demonstrations using six business and technology criteria. Ranked the options and documented the trade-offs. Senior management made the selection.
   - title: Project management & delivery
-    description: Served as Project Manager and Scrum Master, leading an 11-person team in Belgium. Developed implementation plans incorporating estimated development costs, staffing requirements and resource allocation across workstreams.
+    description: Served as Project Manager and Scrum Master for a 12-month CSRD reporting workstream, leading an 11-person team in Belgium. Estimated development costs and planned staffing and resource allocation across workstreams.
     emphasis: Project Manager and Scrum Master
   - title: Executive alignment & implementation
-    description: Presented quarterly updates to senior management on technology choices, budget constraints and international legal considerations. Co-developed the reporting application with the client's local IT team, translating ESRS requirements into reporting datapoints.
+    description: Briefed senior management quarterly on technology choices, budget constraints and cross-border legal requirements. Co-developed the application with the client's IT team, mapping ESRS requirements to reporting data points.
   outcome:
     value: ~200-page
     label: sustainability report that successfully passed external limited assurance
-    note: A coordinated reporting process across 31 entities and more than 30 countries.
+    note: Standardised templates and evidence collection helped 31 entities across 30+ countries report consistently.
 tags:
 - Programme Leadership
 - CSRD

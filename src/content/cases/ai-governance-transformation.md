@@ -18,7 +18,7 @@ story:
   - title: Governance & operating model
     description: Translated EU AI Act requirements into a Target Operating Model, defining roles, decision rights, governance councils and escalation mechanisms.
   - title: Prioritisation & adoption
-    description: Prioritised AI opportunities against business value, feasibility, risk and readiness. Chaired the cross-functional AI working group and designed a mandatory four-part AI learning programme.
+    description: Ranked use cases by value, feasibility, risk and readiness. Chaired the 12-person AI working group and designed four mandatory modules covering AI fundamentals, AI fluency, Copilot and Copilot Studio.
   outcome:
     value: 2-year
     label: funded AI roadmap approved by the Managing Director
