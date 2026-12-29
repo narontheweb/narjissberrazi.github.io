@@ -1,27 +1,28 @@
 ---
-title: AI Strategy, Governance & Transformation
+title: AI Strategy & Operating Model
 clientLabel: Flemish Public Organisation
 sector: Public Sector
-order: 3
+order: 1
 preview:
   value: 2-year
-  label: roadmap
+  label: funded roadmap
   facts:
-  - 10 AI use cases prioritised
-  - 12-person AI working group
+  - 10 prioritised AI use cases
+  - 1,200 employees
 story:
   preserveIntroduction: true
   actions:
-  - title: Governance design
-    description: Defined roles, councils, decision rights and escalation paths.
-  - title: Prioritisation & alignment
-    description: Assessed and prioritised use cases using a value, feasibility, risk and readiness matrix; chaired and now facilitate the cross-functional working group across management, business and IT.
-  - title: Capability building
-    description: Designed the four-part mandatory AI programme covering AI fundamentals, AI fluency, Microsoft Copilot and Copilot Studio.
+  - title: Strategy & investment planning
+    description: Developed an organisation-wide AI strategy and presented the proposed direction, estimated return on investment and associated costs to C-level executives, including the CFO, CIO and CDO.
+    emphasis: C-level executives
+  - title: Governance & operating model
+    description: Translated EU AI Act requirements into a Target Operating Model, defining roles, decision rights, governance councils and escalation mechanisms.
+  - title: Prioritisation & adoption
+    description: Prioritised AI opportunities against business value, feasibility, risk and readiness. Chaired the cross-functional AI working group and designed a mandatory four-part AI learning programme.
   outcome:
-    value: ~300
-    label: office-based employees in the mandatory AI learning rollout
-    note: Rollout is ongoing.
+    value: 2-year
+    label: funded AI roadmap approved by the Managing Director
+    note: Ten prioritised use cases and an ongoing mandatory AI learning rollout targeting approximately 300 office-based employees.
 tags:
 - AI Strategy
 - Target Operating Model

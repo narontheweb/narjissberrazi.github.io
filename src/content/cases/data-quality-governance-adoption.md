@@ -1,27 +1,27 @@
 ---
-title: Data Quality, Governance & Regulatory Transformation
+title: Data Quality & Governance Transformation
 clientLabel: Belgian Bank
 sector: Banking & Financial Services
-order: 2
+order: 3
 preview:
-  value: '40'
-  label: of ~300 DQ issues prioritised
+  value: ~€11M
+  label: estimated annualised impact
   facts:
+  - 40 prioritised issues
   - 8 data domains
-  - 90 governance-role users trained
 story:
-  challenge: An ECB/NBB-supervised bank needed to operationalise BCBS 239 / RDARR expectations. A core team of 7 worked over approximately 8 months, with the engagement ongoing.
+  challenge: Operationalise BCBS 239 and RDARR expectations by strengthening data quality, accountability and remediation processes across eight data domains.
   actions:
-  - title: Prioritisation & impact sizing
-    description: Used an 80/20 approach and quantitative impact sizing to focus remediation effort.
-  - title: Governance & adoption
-    description: Designed governance councils, accountability and a Jira issue process; operationalised Collibra workflows and led training for Data Owners, Stewards and Custodians.
-  - title: Senior reporting
-    description: Reported Data Quality KPIs monthly to the Data Board and Audit Committee.
+  - title: Quantitative analysis & prioritisation
+    description: Applied an 80/20 approach and quantitative impact assessment to prioritise 40 out of approximately 300 data-quality issues.
+  - title: Governance & implementation
+    description: Designed governance councils, accountability structures and issue-management processes. Operationalised Collibra workflows and trained 90 Data Owners, Stewards and Custodians.
+  - title: Executive reporting
+    description: Presented data-quality KPIs and remediation progress to senior governance bodies, including the Data Board and Audit Committee, supporting oversight of the broader transformation programme.
   outcome:
     value: ~€11M
     label: Estimated combined annualised impact
-    note: Simulated from employee time savings and avoided regulatory fines across the 40 prioritised issues.
+    note: Simulated from employee time savings and avoided regulatory fines across the 40 prioritised issues. This figure is an estimate, not realised savings.
     secondary:
       lead: Approximately half
       detail: of the prioritised issues have been resolved.

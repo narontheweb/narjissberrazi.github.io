@@ -6,7 +6,7 @@ const miniature = z.object({label:text,description:text,image:z.string().startsW
 const preview = z.object({value:text,label:text,facts:z.array(text).max(2)});
 const story = z.object({
   challenge:text.optional(), preserveIntroduction:z.boolean().default(false),
-  actions:z.array(z.object({title:text,description:text})).min(1).max(3),
+  actions:z.array(z.object({title:text,description:text,emphasis:text.optional()})).min(1).max(3),
   outcome:z.object({value:text,label:text,note:text.optional(),secondary:z.object({lead:text,detail:text}).optional()}),
 });
 const cases = defineCollection({

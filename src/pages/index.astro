@@ -15,6 +15,7 @@ const experience = (await getCollection('experience')).sort((a,b) => a.data.orde
       <p class="eyebrow"><span class="small-rule" aria-hidden="true"></span>{profile.title}</p>
       <h1 id="hero-heading">{profile.headline}</h1>
       <p class="hero-description">{profile.hero}</p>
+      <p class="hero-description">{profile.advisory}</p>
       <div class="hero-actions"><a class="button button-primary" href="#work">View selected work</a><CvLink class="button button-secondary" /></div>
     </div>
     <figure class="portrait">
@@ -22,7 +23,7 @@ const experience = (await getCollection('experience')).sort((a,b) => a.data.orde
     </figure>
   </section>
   <section class="proof container" aria-label="Areas of expertise">
-    {profile.proof.map(item => <div><strong>{item.value}</strong><p>{item.label}</p></div>)}
+    {profile.proof.map(item => <div><strong>{item}</strong></div>)}
   </section>
   <section class="work-section" id="work" aria-labelledby="work-heading">
     <div class="container section">

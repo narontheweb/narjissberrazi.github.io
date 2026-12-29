@@ -1,17 +1,44 @@
 ---
 interface Props {
+  evaluation?: boolean;
   composition: 'international' | 'priorities' | 'roadmap';
   preview: {value:string;label:string};
 }
-const { composition, preview } = Astro.props;
+const { composition, preview, evaluation } = Astro.props;
 // Counted reporting/issue/domain schematics. Positions are not geography or actual reporting lines.
 const entityNodes = Array.from({length:31},(_,i)=>{
   const angle=(i/31)*Math.PI*2-Math.PI/2;
   return {x:220+190*Math.cos(angle),y:168+132*Math.sin(angle),innerX:220+116*Math.cos(angle),innerY:168+116*Math.sin(angle)};
 });
-const issues = Array.from({length:300},(_,i)=>({x:68+(i%20)*16,y:148+Math.floor(i/20)*8,prioritised:i<40}));
+const issues = Array.from({length:300},(_,i)=>({
+  x:220+((i%20)-9.5)*(17-Math.floor(i/20)*.77),
+  y:120+Math.floor(i/20)*8,
+  prioritised:i>=260
+}));
 const domains = Array.from({length:8},(_,i)=>68+i*(304/7));
 ---
+{evaluation ? (
+  <figure class="evaluation">
+    <figcaption>Technology evaluation framework</figcaption>
+    <ol>
+      <li>6 evaluation criteria
+        <dl>
+          <dt>Business</dt>
+          <dd>Implementation costs</dd>
+          <dd>International usability</dd>
+          <dd>Regulatory & ESRS coverage</dd>
+          <dt>Technology</dt>
+          <dd>IT infrastructure integration</dd>
+          <dd>Data collection & automation</dd>
+          <dd>Auditability & traceability</dd>
+        </dl>
+      </li>
+      <li>3 shortlisted platforms</li>
+      <li>Management decision</li>
+      <li>Implementation</li>
+    </ol>
+  </figure>
+) : (
 <div class:list={['project-visual',`project-visual--${composition}`]}>
   {composition==='international' && <>
     <svg class="reporting-network" viewBox="0 0 440 340" aria-hidden="true" focusable="false">
@@ -23,9 +50,12 @@ const domains = Array.from({length:8},(_,i)=>68+i*(304/7));
   </>}
   {composition==='priorities' && <>
     <div class="project-result"><strong class="result-value">{preview.value}</strong><span class="result-label">{preview.label}</span></div>
-    <svg class="prioritisation-graphic" viewBox="0 0 440 340" aria-hidden="true" focusable="false">
+    <p class="estimate">Based on simulated time savings and avoided regulatory fines.</p>
+    <svg class="prioritisation-graphic" viewBox="0 76 440 264" aria-hidden="true" focusable="false">
+      <text x="34" y="100">~300 issues</text>
+      <text x="304" y="237">40 priorities</text>
       {issues.map(issue=><circle cx={issue.x} cy={issue.y} r="2.5" class:list={['issue-mark',{'is-prioritised':issue.prioritised}]} />)}
-      <path d="M220 272v24M68 296h304" class="governance-link" />
+      <path d="M220 248v48M68 296h304" class="governance-link" />
       {domains.map(x=><><path d={`M${x} 296v22`} class="governance-link" /><circle cx={x} cy="322" r="5" class="domain-node" /></>)}
     </svg>
   </>}
@@ -35,3 +65,20 @@ const domains = Array.from({length:8},(_,i)=>68+i*(304/7));
     </ol>
   </>}
 </div>
+)}
+<style>
+  .evaluation { margin: 28px 0 0; color: var(--navy); font-size: 15px; font-weight: 650 }
+  .evaluation ol { list-style: none; padding: 0 0 0 16px; border-left: 2px solid var(--blue); margin-top: 16px }
+  .evaluation li + li::before { content: "↓"; display: block; color: var(--blue); margin: 4px 0 }
+  .evaluation dt { margin-top: 10px; color: var(--blue) }
+  .evaluation dd { margin: 3px 0; font-weight: 450; color: var(--muted) }
+  .prioritisation-graphic text { fill: var(--navy); font-size: 19px; font-weight: 600 }
+  @media screen {
+    .project-visual--priorities { display: flex; flex-direction: column; justify-content: center; gap: 8px }
+    .project-visual--priorities .project-result { position: static; justify-content: center }
+    .project-visual--priorities .result-value { font-size: clamp(42px, 5vw, 64px); white-space: nowrap }
+    .project-visual--priorities .result-label { max-width: 13ch; font-size: 15px }
+    .project-visual--priorities .estimate { margin: 0 auto; max-width: 38ch; text-align: center; font-size: 14px; line-height: 1.4 }
+    .project-visual--priorities svg { position: static; min-height: 0; height: 185px }
+  }
+</style>

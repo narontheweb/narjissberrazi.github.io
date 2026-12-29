@@ -1,55 +1,43 @@
 {
   "name": "Narjiss Berrazi",
   "title": "Data & AI Transformation Specialist",
-  "descriptor": "Data & AI Strategy | Governance | Change & Adoption",
-  "headline": "Turning Data & AI ambition into governed, adopted and scalable transformation.",
-  "hero": "I'm a Data & AI Transformation Specialist at KPMG Belgium, with three years of Big Four consulting experience across banking, the public sector and international organisations. I combine strategy, governance, business and technology expertise to translate complex challenges into operating models, practical delivery and organisational adoption.",
+  "descriptor": "Technology Strategy | Data & AI Transformation | Governance & Operating Models | Transformation Delivery",
+  "headline": "Bridging business strategy and technology to deliver scalable transformation.",
+  "hero": "I'm a Data & AI Transformation Specialist at KPMG Belgium, with three years of Big Four consulting experience across banking, the public sector and international organisations.",
   "email": "narjiss.berrazi@hotmail.com",
   "linkedin": "https://www.linkedin.com/in/narjiss-berrazi-332657196/",
   "cv": "/cv/Narjiss_Berrazi_CV.pdf",
   "portrait": "/images/narjiss-berrazi-headshot",
   "proof": [
-    {
-      "value": "Data & AI Transformation",
-      "label": "Strategy, operating models & delivery"
-    },
-    {
-      "value": "Governance & Strategy",
-      "label": "Decision-making, ownership & roadmaps"
-    },
-    {
-      "value": "Change & Adoption",
-      "label": "Stakeholder engagement, communication & training"
-    },
-    {
-      "value": "Business & Technology",
-      "label": "Requirements, alignment & implementation"
-    }
+    "Technology Strategy",
+    "Data & AI Transformation",
+    "Governance & Operating Models",
+    "Transformation Delivery"
   ],
   "expertise": [
     {
-      "title": "Shape strategy & opportunities",
-      "text": "Assess needs, Data & AI maturity and opportunities; set priorities and roadmaps."
+      "title": "Technology & AI Strategy",
+      "text": "Develop technology strategies, assess opportunities and translate business priorities into actionable roadmaps."
     },
     {
-      "title": "Design governance & operating models",
-      "text": "Define ownership, roles, councils and decision rights through practical Data & AI operating models."
+      "title": "Technology Assessment & Selection",
+      "text": "Evaluate digital solutions against business, technical, regulatory and financial requirements."
     },
     {
-      "title": "Bridge business & technology",
-      "text": "Translate business priorities into requirements and align business and technical teams."
+      "title": "Business Value & Investment Analysis",
+      "text": "Assess potential returns, estimate costs and prioritise initiatives based on business value and feasibility."
     },
     {
-      "title": "Drive implementation & delivery",
-      "text": "Coordinate actions, dependencies and stakeholders to move roadmaps into implementation."
+      "title": "Governance & Operating Models",
+      "text": "Design organisational structures, governance mechanisms, responsibilities and decision rights."
     },
     {
-      "title": "Lead change & adoption",
-      "text": "Build alignment through communication, workshops, training and new ways of working."
+      "title": "Project & Transformation Delivery",
+      "text": "Lead multidisciplinary teams, plan resources and manage delivery through structured and agile approaches."
     },
     {
-      "title": "Build AI knowledge & capability",
-      "text": "Develop guidance, learning, communities and knowledge sharing for responsible AI adoption."
+      "title": "Executive Advisory & Change",
+      "text": "Present recommendations to C-level stakeholders and support organisational alignment, capability building and adoption."
     }
   ],
   "experienceIntro": "My transformation work is supported by hands-on experience across data platforms, data modelling, analytics, reporting and user enablement — giving me the practical understanding to translate between business needs and technical delivery.",
@@ -130,5 +118,6 @@
       ],
       "scope": "Solution-level understanding."
     }
-  ]
+  ],
+  "advisory": "I advise organisations on technology strategy, investment decisions and operating models, translating complex business challenges into actionable roadmaps and leading their delivery across business and IT teams."
 }

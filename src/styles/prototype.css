@@ -54,7 +54,8 @@
 .case-story>section{min-width:0}
 .case-story h4{font-size:18px;line-height:1.4;margin:0 0 22px;font-weight:650}
 .case-story p,.story-actions dd{font-size:16px;line-height:1.6;color:var(--muted);margin:0}
-.case-story .case-introduction{margin-bottom:24px}
+.case-story .case-introduction{margin-top:20px}
+.hero-description + .hero-description{margin-top:12px}
 .story-actions{display:grid;gap:22px;margin:0}
 .story-actions dt{font-size:16px;line-height:1.5;font-weight:650;color:var(--ink);margin-bottom:6px}
 .story-actions dd{margin:0}

@@ -1,27 +1,28 @@
 ---
-title: CSRD Reporting Transformation
+title: International ESG Technology Transformation
 clientLabel: Global Postal & Logistics Group
 sector: Postal & Logistics
-order: 1
+order: 2
 preview:
   value: '31'
-  label: reporting entities / 30+ countries
+  label: reporting entities
   facts:
-  - 11-person team led in Belgium
-  - 100+ international stakeholders
+  - 30+ countries
+  - 100+ stakeholders
 story:
-  challenge: Coordinate consistent ESRS reporting across countries and functions, with clear ESG data ownership and evidence ready for external limited assurance.
+  challenge: Establish a scalable and auditable ESG reporting process across an international group, combining regulatory requirements, technology selection and coordinated implementation across legal entities.
   actions:
-  - title: Workstream leadership
-    description: Led the 12-month ESG reporting workstream, establishing ownership, governance and delivery routines.
-  - title: Reporting discipline
-    description: Standardised templates, entity guidance and audit-evidence processes to strengthen consistency and traceability.
-  - title: Reporting application
-    description: Co-built with the client’s local IT team, linking ESRS requirements to reporting datapoints and supporting reporting across all datapoints.
+  - title: Technology assessment & selection
+    description: Evaluated ESG reporting platforms through vendor demonstrations and a structured assessment covering six business and technology criteria. Ranked three shortlisted solutions and prepared a comparative assessment to support senior management's selection decision.
+  - title: Project management & delivery
+    description: Served as Project Manager and Scrum Master, leading an 11-person team in Belgium. Developed implementation plans incorporating estimated development costs, staffing requirements and resource allocation across workstreams.
+    emphasis: Project Manager and Scrum Master
+  - title: Executive alignment & implementation
+    description: Presented quarterly updates to senior management on technology choices, budget constraints and international legal considerations. Co-developed the reporting application with the client's local IT team, translating ESRS requirements into reporting datapoints.
   outcome:
     value: ~200-page
-    label: sustainability report
-    note: Successfully passed external limited assurance.
+    label: sustainability report that successfully passed external limited assurance
+    note: A coordinated reporting process across 31 entities and more than 30 countries.
 tags:
 - Programme Leadership
 - CSRD
