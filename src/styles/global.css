@@ -75,7 +75,6 @@
 .case-evidence .evidence-list strong,.case-evidence .evidence-primary strong{font-size:16px;line-height:1.6;font-weight:650}
 .evidence-list .evidence-value,.evidence-list .evidence-primary .evidence-value{font-size:inherit;font-weight:inherit}
 .case-evidence .evidence-note{margin-top:5px}
-.technical-scope{display:block;margin-top:4px}
 .contact-inner>.button{flex-shrink:0}
 .site-footer .footer-bottom{border:0;margin:0;padding:0}
 @media(max-width:700px){.contact-inner>.button{margin-top:24px}}

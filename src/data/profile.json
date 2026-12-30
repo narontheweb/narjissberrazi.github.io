@@ -3,7 +3,7 @@
   "title": "Data & AI Transformation Specialist",
   "descriptor": "Technology Strategy | Data & AI Transformation | Governance & Operating Models | Transformation Delivery",
   "headline": "Making data and AI work for people.",
-  "hero": "I’m Narjiss, a Data & AI Transformation Specialist at KPMG Belgium. Over the past three years, I’ve worked with banks, public organisations and international logistics teams. One question keeps coming up: what will actually change for the people doing the work?",
+  "hero": "I’m Narjiss, a Data & AI Transformation Specialist at KPMG Belgium. For more than three years, I’ve advised organisations across industries on where to invest in data and AI and led teams through implementation.",
   "email": "narjiss.berrazi@hotmail.com",
   "linkedin": "https://www.linkedin.com/in/narjiss-berrazi-332657196/",
   "cv": "/cv/Narjiss_Berrazi_CV.pdf",
@@ -120,17 +120,15 @@
       "items": [
         "R",
         "Python"
-      ],
-      "scope": "Working knowledge of R; foundational Python."
+      ]
     },
     {
       "domain": "Cloud & platform exposure",
       "items": [
         "Microsoft Azure",
         "Microsoft Fabric"
-      ],
-      "scope": "Solution-level understanding."
+      ]
     }
   ],
-  "advisory": "I start by listening to the people closest to the problem. Together, we work out where technology could help, what it would cost and who needs to be involved. I take those choices to leadership, then work alongside business and IT teams to put the decision into practice."
+  "advisory": "What I enjoy most is working on both sides of a decision. I help senior leaders weigh the potential value, costs and risks of a new technology. Then I work alongside business and IT teams to put it into practice, from defining responsibilities to supporting the people who will use it."
 }

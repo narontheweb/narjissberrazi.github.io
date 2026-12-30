@@ -38,7 +38,7 @@ const experience = (await getCollection('experience')).sort((a,b) => a.data.orde
   <section class="expertise-section" id="core-expertise" aria-labelledby="expertise-heading"><div class="section container expertise">
     <div class="section-heading"><h2 id="expertise-heading">{profile.expertiseHeadline}</h2></div>
     <div class="expertise-grid">{profile.expertise.map(item => <article><h3>{item.title}</h3><p>{item.text}</p>
-      <a class="project-link" href={`#case-title-${item.project}`}>See {item.example} <span aria-hidden="true">↗</span></a></article>)}</div>
+      <a class="project-link" href={`#case-title-${item.project}`}>See {item.example}</a></article>)}</div>
   </div></section>
   <section class="foundation-section" id="broader-experience" aria-labelledby="breadth-heading"><div class="section container breadth">
     <div class="section-heading"><p class="eyebrow">03 / Broader experience</p><h2 id="breadth-heading">{profile.experienceHeadline}</h2><p class="section-intro">{profile.experienceIntro}</p></div>
@@ -48,9 +48,9 @@ const experience = (await getCollection('experience')).sort((a,b) => a.data.orde
     <div class="section-heading"><p class="eyebrow">04 / Credentials</p><h2 id="credentials-heading">Education, Skills & Credentials</h2></div>
     <div class="credentials-grid">
       <div><h3>Education</h3>{profile.education.map(education => <div class="education-entry"><p class="education-institution">{education.institution}</p><strong>{education.degree}</strong>{education.major && <p><em>{education.major}</em></p>}{education.additional && <strong class="additional-degree">{education.additional}</strong>}{education.distinction && <p><em>{education.distinction}</em></p>}</div>)}
-      <div><h3>Languages</h3><p class="language-copy">{profile.languages.fluent.join(' · ')} — Fluent</p><p class="language-copy">{profile.languages.basic.join(' · ')} — Basic understanding</p></div>
+      <div><h3>Languages</h3><p class="language-copy">{profile.languages.fluent.join(' · ')}</p></div>
       </div>
-      <div class="technical-skills"><h3>Technical Skills & Certifications</h3><dl class="technical-groups">{profile.technicalSkills.map(group=><div><dt>{group.domain}</dt><dd>{group.items.join(' · ')}{group.scope && <span class="technical-scope">{group.scope}</span>}</dd></div>)}</dl>
+      <div class="technical-skills"><h3>Technical Skills & Certifications</h3><dl class="technical-groups">{profile.technicalSkills.map(group=><div><dt>{group.domain}</dt><dd>{group.items.join(' · ')}</dd></div>)}</dl>
         <h4>Other</h4><ul class="certification-list">{profile.certifications.map(certification => <li>{certification}</li>)}</ul></div>
       <div class="leadership-contributions">
         <h3>Leadership & Firm Contributions at KPMG Belgium</h3>

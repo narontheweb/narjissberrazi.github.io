@@ -14,7 +14,7 @@ story:
   - title: Strategy & investment planning
     description: As the sole consultant, I worked alongside eight members of the client’s internal team for about a year. I developed the AI strategy and presented the proposed investments, costs and expected returns to the Architecture Board and senior management.
     emphasis: Architecture Board and senior management
-  - title: Governance & operating model
+  - title: Governance & Operating Model
     description: Translated EU AI Act requirements into a Target Operating Model, defining roles, decision rights, governance councils and escalation mechanisms.
   - title: Prioritisation & adoption
     description: Ranked use cases by value, feasibility, risk and readiness. Chaired the 12-person AI working group and designed four mandatory modules covering AI fundamentals, AI fluency, Copilot and Copilot Studio.
