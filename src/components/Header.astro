@@ -5,7 +5,8 @@ import CvLink from './CvLink.astro';
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="#home"><span>{profile.name}</span></a>
-    <nav aria-label="Main navigation">
+    <button type="button" class="phone-menu" aria-expanded="false" aria-controls="primary-nav" hidden>Menu</button>
+    <nav id="primary-nav" aria-label="Main navigation">
       <a href="#home" class="nav-home" data-section-link="home" aria-current="location">Home</a><a href="#work" data-section-link="work">Work</a><a href="#credentials" data-section-link="credentials">Credentials</a>
       <a class="header-social" href={profile.linkedin} target="_blank" rel="noopener noreferrer">
         <svg aria-hidden="true" focusable="false" width="17" height="17" viewBox="0 0 24 24" fill="currentColor">

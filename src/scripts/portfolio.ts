@@ -1,4 +1,5 @@
 const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
+const phone = matchMedia('(max-width: 700px), (max-width: 940px) and (max-height: 500px) and (pointer: coarse)');
 const runningMotion = new Set<Animation>();
 function animate(element: HTMLElement, frames: Keyframe[] | PropertyIndexedKeyframes, options: KeyframeAnimationOptions) {
   const animation = element.animate(frames, options);
@@ -13,7 +14,7 @@ const caseAnimations = new Map<HTMLElement, Animation>();
 let accordionSequence = 0;
 let cancelPreservation = () => {};
 let settleAccordion: (() => void) | undefined;
-function toggleCase(clicked: HTMLButtonElement) {
+function toggleCase(clicked: HTMLButtonElement, revealDetails = false) {
   const shouldOpen = clicked.getAttribute('aria-expanded') !== 'true';
   let anchorTop = clicked.getBoundingClientRect().top;
   const states = new Map(cases.map(({ panel }) => [panel, {
@@ -34,6 +35,7 @@ function toggleCase(clicked: HTMLButtonElement) {
   const stopPreserving = () => {
     // Passive scroll input may already have moved the viewport on the compositor.
     // Keep that new reading position when settling the remaining layout change.
+    revealDetails = false;
     anchorTop = clicked.getBoundingClientRect().top;
     finish();
     preserveAnchor = false;
@@ -70,6 +72,11 @@ function toggleCase(clicked: HTMLButtonElement) {
     correctViewport();
     document.documentElement.classList.remove('accordion-transition');
     settleAccordion = undefined;
+    if (revealDetails && shouldOpen && phone.matches) {
+      const panel = document.getElementById(clicked.getAttribute('aria-controls')!)!;
+      // Leave the close control visible above the start of the story.
+      panel.scrollIntoView({ block: 'start', behavior: motionPreference.matches ? 'instant' : 'smooth' });
+    }
   };
   settleAccordion = finish;
   for (const { button, panel } of cases) {
@@ -103,7 +110,7 @@ function toggleCase(clicked: HTMLButtonElement) {
   preserveFrame();
   Promise.allSettled([...caseAnimations.values()].map(animation => animation.finished)).then(finish);
 }
-caseButtons.forEach(button => button.addEventListener('click', () => toggleCase(button)));
+caseButtons.forEach(button => button.addEventListener('click', () => toggleCase(button, true)));
 window.addEventListener('resize', () => settleAccordion?.());
 
 // Reveal the linked case and position it after the accordion has settled.
@@ -116,7 +123,8 @@ function revealProject(hash: string) {
     settleAccordion?.();
   }
   match.button.focus({preventScroll: true});
-  document.getElementById(hash.slice(1))?.scrollIntoView({behavior: 'instant', block: 'start'});
+  const target = phone.matches ? match.panel : document.getElementById(hash.slice(1));
+  target?.scrollIntoView({behavior: 'instant', block: 'start'});
 }
 document.querySelectorAll<HTMLAnchorElement>('.project-link').forEach(link => {
   link.addEventListener('click', event => {
@@ -153,6 +161,31 @@ motionPreference.addEventListener('change', event => {
 const header = document.querySelector<HTMLElement>('.site-header')!;
 const work = document.querySelector<HTMLElement>('#work')!;
 const credentials = document.querySelector<HTMLElement>('#credentials')!;
+const menu = header.querySelector<HTMLButtonElement>('.phone-menu')!;
+const setMenu = (open: boolean) => {
+  menu.setAttribute('aria-expanded', String(open));
+  menu.textContent = open ? 'Close' : 'Menu';
+};
+const syncMenu = () => {
+  menu.hidden = !phone.matches;
+  setMenu(false);
+};
+syncMenu();
+phone.addEventListener('change', syncMenu);
+menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') !== 'true'));
+document.addEventListener('click', event => {
+  if (menu.getAttribute('aria-expanded') === 'true' && !menu.contains(event.target as Node)) setMenu(false);
+});
+header.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+    setMenu(false);
+    menu.focus();
+  }
+});
+document.addEventListener('focusin', event => {
+  if (menu.getAttribute('aria-expanded') === 'true' && !header.contains(event.target as Node)) setMenu(false);
+});
+
 const navigation = [...document.querySelectorAll<HTMLAnchorElement>('[data-section-link]')];
 let scheduled = false;
 function updateNavigation() {
