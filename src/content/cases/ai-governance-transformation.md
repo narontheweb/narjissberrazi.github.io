@@ -1,5 +1,5 @@
 ---
-title: Developing an AI strategy and operating model
+title: Developing an AI Strategy and Operating Model
 clientLabel: Flemish Public Organisation
 sector: Public Sector
 order: 1
@@ -8,28 +8,27 @@ preview:
   label: funded AI roadmap
   facts:
   - Prioritised 10 AI use cases for an organisation of 1,200 employees.
-  - Designed a mandatory AI literacy programme for around 300 office-based employees.
+  - Designed a mandatory AI literacy programme for around 300 employees.
 story:
-  preserveIntroduction: true
   actions:
   - title: Strategy & investment planning
-    description: Developed an organisation-wide AI strategy and presented the proposed direction, estimated return on investment and associated costs to C-level executives, including the CFO, CIO and CDO.
-    emphasis: C-level executives
+    description: As the sole consultant, I worked alongside eight members of the client’s internal team for about a year. I developed the AI strategy and presented the proposed investments, costs and expected returns to the Architecture Board and senior management.
+    emphasis: Architecture Board and senior management
   - title: Governance & operating model
     description: Translated EU AI Act requirements into a Target Operating Model, defining roles, decision rights, governance councils and escalation mechanisms.
   - title: Prioritisation & adoption
     description: Ranked use cases by value, feasibility, risk and readiness. Chaired the 12-person AI working group and designed four mandatory modules covering AI fundamentals, AI fluency, Copilot and Copilot Studio.
   outcome:
     value: 2-year
-    label: funded AI roadmap approved by the Managing Director
-    note: Ten prioritised use cases and an ongoing mandatory AI learning rollout targeting approximately 300 office-based employees.
+    label: funded AI roadmap approved by senior management
+    note: The roadmap covers ten priority use cases. Mandatory AI training is rolling out to around 300 employees.
 tags:
 - AI Strategy
 - Target Operating Model
 - Governance
 - Change & Adoption
-summary: Developed an organisation-wide AI strategy and Target Operating Model, translating EU AI Act requirements into governance and a funded 2-year roadmap approved by the Managing Director.
-context: A Flemish public organisation of approximately 1,200 employees needed a coherent organisation-wide AI direction. The engagement spanned approximately 12 months with a team of 8.
+summary: Developed an organisation-wide AI strategy and Target Operating Model, translating EU AI Act requirements into governance and a funded 2-year roadmap approved by senior management.
+context: As generative AI tools spread across a Flemish public organisation of 1,200 employees, staff lacked clear rules on what data they could share. How could the organisation protect business-critical information while deciding which AI uses to support?
 challenge: Move from strategy into funded implementation and adoption, with clear governance, prioritised opportunities and practical capability building across management, business and IT.
 contribution:
 - lead: Developed the organisation-wide AI strategy and Target Operating Model
@@ -37,21 +36,21 @@ contribution:
 - lead: Translated EU AI Act requirements into governance and decision rights
   detail: ', defining roles, councils and escalation paths.'
 - lead: Developed a 2-year implementation roadmap
-  detail: ' approved by the Managing Director, with budget secured.'
+  detail: ' approved by senior management, with budget secured.'
 - lead: Assessed and prioritised 10 AI use cases
   detail: ' on value, feasibility, risk and readiness to focus the roadmap.'
 - lead: Chaired and now facilitate the 12-person cross-functional AI working group
   detail: ' across management, business and IT.'
 - lead: Designed the four-part mandatory AI learning programme
-  detail: ', now rolling out to approximately 300 office-based employees and covering AI fundamentals, AI fluency, Microsoft Copilot and Copilot Studio.'
+  detail: ', now rolling out to approximately 300 employees and covering AI fundamentals, AI fluency, Microsoft Copilot and Copilot Studio.'
 evidence:
 - label: 10 AI use cases prioritised
   priority: true
 - label: 12-person cross-functional AI working group
-- label: 2-year roadmap approved by the Managing Director
+- label: 2-year roadmap approved by senior management
   note: Budget secured.
   priority: true
-- label: ~300 office-based employees in mandatory AI learning rollout
+- label: ~300 employees in mandatory AI learning rollout
 deliverables:
 - title: AI Strategy & 2-year Roadmap
 - title: Target Operating Model

@@ -9,13 +9,12 @@ const { story } = data;
 <div id={`case-${id}`} class="case-panel" role="region" aria-labelledby={`case-control-${id}`} aria-hidden="true" inert hidden>
   <div class="case-narrative case-story">
     <section class="story-challenge"><h4>The Challenge</h4><p>{story.challenge ?? data.context}</p>
-      {story.preserveIntroduction && <p class="case-introduction">{data.summary}</p>}
-      {id === 'csrd-transformation' && <ProjectVisual composition="international" preview={data.preview} evaluation />}
     </section>
     <section class="story-contribution"><h4>My Contribution</h4>
-      <dl class="story-actions">{story.actions.map(action=><div><dt>{action.title}</dt><dd>
+      <dl class="story-actions">{story.actions.map((action,index)=><div><dt>{action.title}</dt><dd>
         {action.emphasis ? action.description.split(action.emphasis).map((part,i) =>
           <>{i > 0 && <strong>{action.emphasis}</strong>}{part}</>) : action.description}
+        {id === 'csrd-transformation' && index === 0 && <ProjectVisual composition="international" preview={data.preview} evaluation />}
       </dd></div>)}</dl>
     </section>
     <section class="story-outcome"><h4>The Outcome</h4>

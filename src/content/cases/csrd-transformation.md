@@ -7,10 +7,10 @@ preview:
   value: '31'
   label: reporting entities
   facts:
-  - Led an 11-person team and coordinated more than 100 stakeholders.
-  - Assessed three platforms and co-developed the reporting application with local IT.
+  - Led an 11-person team in Belgium and coordinated 100+ international stakeholders.
+  - Conducted a technical vendor assessment and co-developed the reporting application with local IT.
 story:
-  challenge: Establish a scalable and auditable ESG reporting process across an international group, combining regulatory requirements, technology selection and coordinated implementation across legal entities.
+  challenge: The EU’s Corporate Sustainability Reporting Directive (CSRD) required the group to consolidate sustainability data from 31 entities across more than 30 countries. The group needed a platform and a common process that would let auditors trace each figure back to its source.
   actions:
   - title: Technology assessment & selection
     description: Assessed three shortlisted ESG platforms through vendor demonstrations using six business and technology criteria. Ranked the options and documented the trade-offs. Senior management made the selection.

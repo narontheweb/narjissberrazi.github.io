@@ -13,8 +13,8 @@ const issues = Array.from({length:300},(_,i)=>({
 const domains = Array.from({length:8},(_,i)=>68+i*(304/7));
 ---
 {evaluation ? (
-  <figure class="evaluation">
-    <figcaption>Technology evaluation framework</figcaption>
+  <details class="evaluation">
+    <summary>Technology evaluation framework</summary>
     <ol>
       <li>6 evaluation criteria
         <dl>
@@ -32,13 +32,24 @@ const domains = Array.from({length:8},(_,i)=>68+i*(304/7));
       <li>Management decision</li>
       <li>Implementation</li>
     </ol>
-  </figure>
+  </details>
 ) : (
 <div class:list={['project-visual',`project-visual--${composition}`]}>
   {composition==='international' && <>
     <ol class="reporting-flow" aria-label="ESG reporting outcome">
       <li><strong>{preview.value}</strong> {preview.label}</li>
-      <li>One consolidated sustainability report</li>
+      <li>
+        <svg class="report-icon" viewBox="0 0 90 76" aria-hidden="true">
+          <g fill="#fff" stroke="currentColor" stroke-width="1.6">
+            <rect x="15" y="12" width="46" height="57" rx="4" transform="rotate(-9 38 40)"/>
+            <rect x="24" y="5" width="46" height="60" rx="4"/>
+            <path d="M32 16h29M32 22h19"/>
+          </g>
+          <path class="bars" stroke="currentColor" stroke-width="5" d="M35 54V43M44 54V36M53 54V30"/>
+          <circle cx="67" cy="55" r="13" fill="currentColor"/>
+          <path class="tick" fill="none" stroke="white" stroke-width="3" d="m60 55 5 5 9-10"/>
+        </svg>
+        One consolidated sustainability report</li>
       <li>Passed external limited assurance</li>
     </ol>
   </>}
@@ -55,13 +66,28 @@ const domains = Array.from({length:8},(_,i)=>68+i*(304/7));
   </>}
   {composition==='roadmap' && <>
     <ol class="strategy-steps" aria-label="From generative AI use to a funded roadmap">
-      <li>The rise of generative AI</li><li>AI risks called for clear governance.</li><li class="project-result"><strong class="result-value">{preview.value}</strong><span class="result-label">{preview.label}</span></li>
+      <li>Generative AI use raised data risks</li>
+      <li>Defined rules and responsibilities</li>
+      <li>Ranked use cases by value and risk</li>
+      <li>Presented costs and expected returns</li>
+      <li class="project-result"><strong class="result-value">{preview.value}</strong><span class="result-label">{preview.label}</span></li>
     </ol>
   </>}
 </div>
 )}
 <style>
-  .evaluation { margin: 28px 0 0; color: var(--navy); font-size: 15px; font-weight: 650 }
+  .evaluation summary { cursor:pointer; padding-block:10px; font-size:15px; border-block:1px solid var(--line); align-items:center }
+  .evaluation summary::after { content:"+"; font-size:20px; line-height:1 }
+  .evaluation[open] summary::after { content:"−" }
+  .report-icon { position:static; display:block; width:80px; height:68px; margin:0 auto 6px; color:#aa3454 }
+  @media (prefers-reduced-motion:no-preference) {
+    .bars { transform-origin: center bottom; transform-box:fill-box }
+    :global(.project-card:is(:hover,:focus-within)) .bars { animation: rise-bars .65s ease-out both }
+    :global(.project-card:is(:hover,:focus-within)) .tick { stroke-dasharray:24; animation: sign-off .45s .55s both }
+    @keyframes rise-bars { from { transform:scaleY(.04) } }
+    @keyframes sign-off { from { stroke-dashoffset:24 } to { stroke-dashoffset:0 } }
+  }
+  .evaluation { margin: 10px 0 0; color: var(--navy); font-size: 15px; font-weight: 650 }
   .evaluation ol { list-style: none; padding: 0 0 0 16px; border-left: 2px solid var(--blue); margin-top: 16px }
   .evaluation li + li::before { content: "↓"; display: block; color: var(--blue); margin: 4px 0 }
   .evaluation dt { margin-top: 10px; color: var(--blue) }

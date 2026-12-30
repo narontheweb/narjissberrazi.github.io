@@ -1,5 +1,5 @@
 ---
-title: Prioritising data quality issues by business impact
+title: Prioritising Data Quality issues by business impact
 clientLabel: Belgian Bank
 sector: Banking & Financial Services
 order: 3
@@ -8,23 +8,19 @@ preview:
   label: estimated annualised impact
   facts:
   - Prioritised 40 of roughly 300 issues across 8 data domains by estimating their financial impact.
-  - The bank has resolved about half of those 40 issues.
 story:
-  challenge: Operationalise BCBS 239 and RDARR expectations by strengthening data quality, accountability and remediation processes across eight data domains.
+  challenge: With roughly 300 data quality issues across eight domains, the bank had to decide which posed the greatest risk and who should resolve them. It also needed to demonstrate how it tracked and escalated issues under BCBS 239 and RDARR.
   actions:
   - title: Quantitative analysis & prioritisation
     description: Used an 80/20 approach to focus on 40 of roughly 300 issues. Modelled the potential value of reducing manual work and avoiding regulatory fines.
   - title: Governance & implementation
-    description: Defined governance councils and responsibilities, designed a Jira process for tracking issues and implemented Collibra workflows. Trained 90 Data Owners, Stewards and Custodians.
+    description: Defined governance councils and responsibilities, redesigned the Jira process for tracking issues and implemented Collibra workflows. Trained 90 Data Owners, Stewards and Custodians.
   - title: Executive reporting
-    description: Reported data quality KPIs and remediation progress monthly to the Data Board and Audit Committee.
+    description: Reported data quality KPIs and remediation progress monthly to the Data Board and Audit Committee. Facilitated escalations from operational and tactical councils.
   outcome:
     value: ~€11M
     label: Estimated combined annualised impact
-    note: Simulated from employee time savings and avoided regulatory fines across the 40 prioritised issues. This figure is an estimate, not realised savings.
-    secondary:
-      lead: Approximately half
-      detail: of the prioritised issues have been resolved.
+    note: Simulated from employee time savings and avoided regulatory fines across the 40 prioritised issues.
 tags:
 - Data Governance
 - Data Quality
@@ -36,7 +32,7 @@ context: An ECB/NBB-supervised bank needed to operationalise BCBS 239 / RDARR ex
 challenge: Focus remediation on the most material issues, quantify potential annualised impact and translate supervisory requirements into accountable governance, usable workflows and senior-management reporting.
 contribution:
 - lead: Prioritised 40 of ~300 Data Quality issues
-  detail: ' using an 80/20 approach to focus remediation effort; approximately half of the prioritised issues have been resolved.'
+  detail: ' using an 80/20 approach to focus remediation effort.'
 - lead: Sized ~€11M estimated combined annualised impact
   detail: ' across the 40 prioritised issues, simulated from employee time savings and avoided regulatory fines.'
 - lead: Designed governance councils, accountability and a Jira-based issue process

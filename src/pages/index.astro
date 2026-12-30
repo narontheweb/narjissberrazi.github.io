@@ -47,11 +47,11 @@ const experience = (await getCollection('experience')).sort((a,b) => a.data.orde
   <section class="credentials-section" id="credentials" aria-labelledby="credentials-heading"><div class="credentials container section">
     <div class="section-heading"><p class="eyebrow">04 / Credentials</p><h2 id="credentials-heading">Education, Skills & Credentials</h2></div>
     <div class="credentials-grid">
-      <div><h3>Education</h3>{profile.education.map(education => <div class="education-entry"><p class="education-institution">{education.institution}</p><strong>{education.degree}</strong>{education.major && <p>{education.major}</p>}{education.additional && <strong class="additional-degree">{education.additional}</strong>}{education.distinction && <p>{education.distinction}</p>}</div>)}
+      <div><h3>Education</h3>{profile.education.map(education => <div class="education-entry"><p class="education-institution">{education.institution}</p><strong>{education.degree}</strong>{education.major && <p><em>{education.major}</em></p>}{education.additional && <strong class="additional-degree">{education.additional}</strong>}{education.distinction && <p><em>{education.distinction}</em></p>}</div>)}
       <div><h3>Languages</h3><p class="language-copy">{profile.languages.fluent.join(' · ')} — Fluent</p><p class="language-copy">{profile.languages.basic.join(' · ')} — Basic understanding</p></div>
       </div>
       <div class="technical-skills"><h3>Technical Skills & Certifications</h3><dl class="technical-groups">{profile.technicalSkills.map(group=><div><dt>{group.domain}</dt><dd>{group.items.join(' · ')}{group.scope && <span class="technical-scope">{group.scope}</span>}</dd></div>)}</dl>
-        <h4>Certifications</h4><ul class="certification-list">{profile.certifications.map(certification => <li>{certification}</li>)}</ul></div>
+        <h4>Other</h4><ul class="certification-list">{profile.certifications.map(certification => <li>{certification}</li>)}</ul></div>
       <div class="leadership-contributions">
         <h3>Leadership & Firm Contributions at KPMG Belgium</h3>
         <div class="roles">{profile.firmContributions.map(role => <article>

@@ -126,3 +126,23 @@
 @media screen and (max-width: 360px) {
   .site-header nav, .site-header nav .nav-cv { font-size: 12px }
 }
+
+@media screen {
+  .hero h1 { font-size:clamp(34px,3.55vw,52px); text-wrap:balance }
+  .hero .hero-description { font-size:clamp(17px,1.35vw,20px); line-height:1.55; max-width:59ch; color:#373741 }
+  .hero .portrait { width:80%; max-width:330px; justify-self:center }
+  .project-visual:is(.project-visual--international,.project-visual--roadmap) { height:auto; min-height:310px; display:grid; align-items:center }
+  .project-visual .reporting-flow { height:auto; padding-block:6px }
+  .reporting-flow li+li::before { display:none }
+  .reporting-flow li+li { margin-top:12px }
+  .project-visual .strategy-steps { grid-template-rows:none; height:auto; gap:14px; padding-block:10px }
+  .strategy-steps>li:not(:last-child)::after { height:calc(100% + 4px) }
+  .strategy-steps>li:nth-last-child(2)::after { height:calc(100% + 30px) }
+  @media(max-width:700px) {
+    .hero .portrait { max-width:260px }
+    .project-visual .strategy-steps>li { padding-left:22px; font-size:15px }
+    .strategy-steps .result-value { font-size:clamp(46px,14vw,60px) }
+    .strategy-steps>.project-result::before { top:22px }
+    .strategy-steps>li:nth-last-child(2)::after { height:calc(100% + 18px) }
+  }
+}
