@@ -15,23 +15,17 @@ const domains = Array.from({length:8},(_,i)=>68+i*(304/7));
 {evaluation ? (
   <details class="evaluation">
     <summary>Technology evaluation framework</summary>
-    <ol>
-      <li>6 evaluation criteria
-        <dl>
-          <dt>Business</dt>
-          <dd>Implementation costs</dd>
-          <dd>International usability</dd>
-          <dd>Regulatory & ESRS coverage</dd>
-          <dt>Technology</dt>
-          <dd>IT infrastructure integration</dd>
-          <dd>Data collection & automation</dd>
-          <dd>Auditability & traceability</dd>
-        </dl>
-      </li>
-      <li>3 shortlisted platforms</li>
-      <li>Management decision</li>
-      <li>Implementation</li>
-    </ol>
+    <div class="criteria">
+      <div>
+        <strong>Business criteria</strong>
+        <ul><li>Implementation costs</li><li>International usability</li><li>Regulatory & ESRS coverage</li></ul>
+      </div>
+      <div>
+        <strong>Technology criteria</strong>
+        <ul><li>IT infrastructure integration</li><li>Data collection & automation</li><li>Auditability & traceability</li></ul>
+      </div>
+    </div>
+    <ol><li>3 shortlisted platforms</li><li>Management decision</li><li>Implementation</li></ol>
   </details>
 ) : (
 <div class:list={['project-visual',`project-visual--${composition}`]}>
@@ -66,7 +60,7 @@ const domains = Array.from({length:8},(_,i)=>68+i*(304/7));
   </>}
   {composition==='roadmap' && <>
     <ol class="strategy-steps" aria-label="From generative AI use to a funded roadmap">
-      <li>Generative AI use raised data risks</li>
+      <li>Growing use of generative AI</li>
       <li>Defined rules and responsibilities</li>
       <li>Ranked use cases by value and risk</li>
       <li>Presented costs and expected returns</li>
@@ -88,10 +82,13 @@ const domains = Array.from({length:8},(_,i)=>68+i*(304/7));
     @keyframes sign-off { from { stroke-dashoffset:24 } to { stroke-dashoffset:0 } }
   }
   .evaluation { margin: 10px 0 0; color: var(--navy); font-size: 15px; font-weight: 650 }
-  .evaluation ol { list-style: none; padding: 0 0 0 16px; border-left: 2px solid var(--blue); margin-top: 16px }
-  .evaluation li + li::before { content: "↓"; display: block; color: var(--blue); margin: 4px 0 }
-  .evaluation dt { margin-top: 10px; color: var(--blue) }
-  .evaluation dd { margin: 3px 0; font-weight: 450; color: var(--muted) }
+  .evaluation { container-type:inline-size }
+  .criteria { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-block:16px }
+  .criteria ul,.evaluation ol { list-style:none; margin:0; padding:0 }
+  .criteria li { font-size:14px; line-height:1.45; color:var(--muted); font-weight:450; margin-top:8px }
+  .evaluation ol { display:flex; flex-wrap:wrap; gap:4px 10px; padding-top:10px; border-top:1px solid var(--line); font-size:13px }
+  .evaluation ol li+li::before { content:"→"; margin-right:8px }
+  @container (max-width:315px) { .criteria { grid-template-columns:1fr } }
   .prioritisation-graphic text { fill: var(--navy); font-size: 19px; font-weight: 600 }
   @media screen {
     .project-visual--priorities { display: flex; flex-direction: column; justify-content: center; gap: 8px }

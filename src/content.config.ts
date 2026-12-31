@@ -3,7 +3,7 @@ import { glob } from 'astro/loaders';
 const sector = z.string().trim().min(1);
 const text = z.string().min(1);
 const miniature = z.object({label:text,description:text,image:z.string().startsWith('/images/').optional(),alt:text.optional()}).refine(item=>!item.image || !!item.alt,{message:'A deliverable image requires descriptive alt text'});
-const preview = z.object({value:text,label:text,facts:z.array(text).max(2)});
+const preview = z.object({value:text,label:text,facts:z.array(text).max(3)});
 const story = z.object({
   challenge:text.optional(),
   actions:z.array(z.object({title:text,description:text,emphasis:text.optional()})).min(1).max(3),

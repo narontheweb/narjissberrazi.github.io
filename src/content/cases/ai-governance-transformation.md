@@ -7,17 +7,18 @@ preview:
   value: 2-year
   label: funded AI roadmap
   facts:
+  - Supported an eight-person client team as its sole external AI strategy and governance adviser.
   - Prioritised 10 AI use cases for an organisation of 1,200 employees.
   - Designed a mandatory AI literacy programme for around 300 employees.
 story:
   actions:
   - title: Strategy & investment planning
-    description: As the sole consultant, I worked alongside eight members of the client’s internal team for about a year. I developed the AI strategy and presented the proposed investments, costs and expected returns to the Architecture Board and senior management.
+    description: As the team’s AI strategy and governance adviser, I spent a year working alongside the client’s staff. I developed the AI strategy and presented the proposed investments, costs and expected returns to the Architecture Board and senior management.
     emphasis: Architecture Board and senior management
   - title: Governance & Operating Model
     description: Translated EU AI Act requirements into a Target Operating Model, defining roles, decision rights, governance councils and escalation mechanisms.
   - title: Prioritisation & adoption
-    description: Ranked use cases by value, feasibility, risk and readiness. Chaired the 12-person AI working group and designed four mandatory modules covering AI fundamentals, AI fluency, Copilot and Copilot Studio.
+    description: Ranked use cases by value, feasibility, risk and readiness. Separated near-term investments from those that needed better data, stronger governance or additional technical capabilities. Chaired the 12-person AI working group and designed four mandatory modules covering AI fundamentals, AI fluency, Copilot and Copilot Studio.
   outcome:
     value: 2-year
     label: funded AI roadmap approved by senior management
@@ -28,7 +29,7 @@ tags:
 - Governance
 - Change & Adoption
 summary: Developed an organisation-wide AI strategy and Target Operating Model, translating EU AI Act requirements into governance and a funded 2-year roadmap approved by senior management.
-context: As generative AI tools spread across a Flemish public organisation of 1,200 employees, staff lacked clear rules on what data they could share. How could the organisation protect business-critical information while deciding which AI uses to support?
+context: Growing adoption of generative AI prompted the organisation to clarify how to protect data, use AI responsibly and decide which opportunities to fund.
 challenge: Move from strategy into funded implementation and adoption, with clear governance, prioritised opportunities and practical capability building across management, business and IT.
 contribution:
 - lead: Developed the organisation-wide AI strategy and Target Operating Model

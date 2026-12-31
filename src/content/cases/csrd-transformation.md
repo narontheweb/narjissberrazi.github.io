@@ -8,7 +8,7 @@ preview:
   label: reporting entities
   facts:
   - Led an 11-person team in Belgium and coordinated 100+ international stakeholders.
-  - Conducted a technical vendor assessment and co-developed the reporting application with local IT.
+  - Conducted a technical vendor assessment and co-developed the ESG reporting application with the client's IT team.
 story:
   challenge: The EU’s Corporate Sustainability Reporting Directive (CSRD) required the group to consolidate sustainability data from 31 entities across more than 30 countries. The group needed a platform and a common process that would let auditors trace each figure back to its source.
   actions:

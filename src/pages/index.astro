@@ -41,22 +41,22 @@ const experience = (await getCollection('experience')).sort((a,b) => a.data.orde
       <a class="project-link" href={`#case-title-${item.project}`}>See {item.example}</a></article>)}</div>
   </div></section>
   <section class="foundation-section" id="broader-experience" aria-labelledby="breadth-heading"><div class="section container breadth">
-    <div class="section-heading"><p class="eyebrow">03 / Broader experience</p><h2 id="breadth-heading">{profile.experienceHeadline}</h2><p class="section-intro">{profile.experienceIntro}</p></div>
+    <div class="section-heading"><h2 id="breadth-heading">{profile.experienceHeadline}</h2><p class="section-intro">{profile.experienceIntro}</p></div>
     <div class="experience-list">{experience.map(entry => <article class:list={['experience-entry', {'secondary-experience':entry.data.secondary}]}><h3>{entry.data.title}</h3><p class="experience-client">{entry.data.clientLabel}</p>{entry.data.sector && <p class="sector-tag">{entry.data.sector}</p>}<p class="experience-description">{entry.data.description}</p></article>)}</div>
   </div></section>
   <section class="credentials-section" id="credentials" aria-labelledby="credentials-heading"><div class="credentials container section">
-    <div class="section-heading"><p class="eyebrow">04 / Credentials</p><h2 id="credentials-heading">Education, Skills & Credentials</h2></div>
+    <div class="section-heading"><h2 id="credentials-heading">Education, Skills & Credentials</h2></div>
     <div class="credentials-grid">
       <div><h3>Education</h3>{profile.education.map(education => <div class="education-entry"><p class="education-institution">{education.institution}</p><strong>{education.degree}</strong>{education.major && <p><em>{education.major}</em></p>}{education.additional && <strong class="additional-degree">{education.additional}</strong>}{education.distinction && <p><em>{education.distinction}</em></p>}</div>)}
-      <div><h3>Languages</h3><p class="language-copy">{profile.languages.fluent.join(' · ')}</p></div>
+      <div><h3>Languages</h3><p class="language-copy">Fluent in {new Intl.ListFormat('en-GB').format(profile.languages.fluent)}.</p></div>
       </div>
-      <div class="technical-skills"><h3>Technical Skills & Certifications</h3><dl class="technical-groups">{profile.technicalSkills.map(group=><div><dt>{group.domain}</dt><dd>{group.items.join(' · ')}</dd></div>)}</dl>
-        <h4>Other</h4><ul class="certification-list">{profile.certifications.map(certification => <li>{certification}</li>)}</ul></div>
+      <div class="technical-skills"><h3>Technical Skills</h3><dl class="technical-groups">{profile.technicalSkills.map(group=><div><dt>{group.domain}</dt><dd>{group.items.join(' · ')}</dd></div>)}</dl>
+        <h3>Professional Certifications</h3><ul class="certification-list">{profile.certifications.map(certification => <li>{certification}</li>)}</ul></div>
       <div class="leadership-contributions">
         <h3>Leadership & Firm Contributions at KPMG Belgium</h3>
         <div class="roles">{profile.firmContributions.map(role => <article>
           <h4>{role.role}</h4>
-          <p class="role-period">{role.since}–present</p>
+          {role.since && <p class="role-period">{role.since}–present</p>}
           <p>{role.description}</p>
         </article>)}</div>
       </div>
