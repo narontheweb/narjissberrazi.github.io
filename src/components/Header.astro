@@ -4,10 +4,24 @@ import CvLink from './CvLink.astro';
 ---
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="#home"><span class="monogram">NB<span>.</span></span><span>{profile.name}</span></a>
-    <nav aria-label="Main navigation">
-      <a href="#home" class="nav-home">Home</a><a href="#work">Work</a><a href="#about">About</a><CvLink class="nav-cv" />
+    <a class="brand" href="#home"><span>{profile.name}</span></a>
+    <button type="button" class="phone-menu" aria-expanded="false" aria-controls="primary-nav" hidden>Menu</button>
+    <nav id="primary-nav" aria-label="Main navigation">
+      <a href="#home" class="nav-home" data-section-link="home" aria-current="location">Home</a><a href="#work" data-section-link="work">Work</a><a href="#credentials" data-section-link="credentials">Credentials</a>
+      <a class="header-social" href={profile.linkedin} target="_blank" rel="noopener noreferrer">
+        <svg aria-hidden="true" focusable="false" width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+          <path fill-rule="evenodd" d="M2 0h20a2 2 0 0 1 2 2v20a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2ZM3.5 9h3.6v11.5H3.5ZM5.3 3a2.1 2.1 0 1 0 0 4.2A2.1 2.1 0 0 0 5.3 3ZM9.4 9v11.5H13v-5.7c0-1.6.3-3 2.1-3s1.9 1.6 1.9 3.1v5.6h3.6v-6.3c0-3.1-.7-5.5-4.3-5.5-1.7 0-2.9.9-3.5 1.9V9Z" />
+        </svg>
+        LinkedIn<span class="sr-only"> (opens in a new tab)</span>
+      </a>
+      <a class="header-social" href={`mailto:${profile.email}`} aria-label={`Email Narjiss Berrazi at ${profile.email}`}>
+        <svg aria-hidden="true" focusable="false" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+          <rect x="2" y="5" width="20" height="14" rx="2" />
+          <path d="m3 6 9 7 9-7" />
+        </svg>
+        Email
+      </a>
+      <CvLink class="nav-cv" showIcon={false} />
     </nav>
-    <a class="header-social" href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
   </div>
 </header>

@@ -1,0 +1,30 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import CaseExpansion from './CaseExpansion.astro';
+import ProjectVisual from './ProjectVisual.astro';
+
+interface Props { entry: CollectionEntry<'cases'>; }
+const { entry } = Astro.props;
+const { data, id } = entry;
+const composition = id === 'csrd-transformation' ? 'international' : id === 'data-quality-governance-adoption' ? 'priorities' : 'roadmap';
+const controlId = `case-control-${id}`;
+const titleId = `case-title-${id}`;
+const actionId = `case-action-${id}`;
+---
+<article class:list={['case-row', 'project-card', `project-card--${composition}`]}>
+  <div class="project-overview">
+    <div class="case-main project-heading">
+      <p class="case-client">{data.clientLabel}</p>
+      <h3 id={titleId}>{data.title}</h3>
+    </div>
+    <ul class="project-facts" aria-label="Supporting project facts">{data.preview.facts.map(fact=><li>{fact}</li>)}</ul>
+    <aside class="project-composition" aria-label={`Project scope: ${data.title}`}>
+      <ProjectVisual composition={composition} preview={data.preview} />
+    </aside>
+    <button id={controlId} class="case-toggle project-trigger" type="button" aria-expanded="false" aria-controls={`case-${id}`} aria-labelledby={`${actionId} ${titleId}`}>
+      <span id={actionId} data-toggle-label>Explore project</span>
+      <span class="project-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" focusable="false"><path d="m6 6 12 12M6 18h12V6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg></span>
+    </button>
+  </div>
+  <CaseExpansion entry={entry} />
+</article>

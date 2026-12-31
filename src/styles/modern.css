@@ -1,0 +1,221 @@
+@media screen {
+  :root {
+    --paper: #fff;
+    --surface: #f5f5f7;
+    --ink: #171721;
+    --muted: #555559;
+    --blue: #38383c;
+    --navy: #171721;
+    --line: #dedee2;
+  }
+  .site-header { background: rgb(255 255 255 / 92%); backdrop-filter: blur(18px); border-color: #ededed }
+  .brand { gap: 10px; letter-spacing: -.035em; font-weight: 720 }
+  .brand::before {
+    content: ''; width: 22px; height: 22px; border-radius: 50%;
+    background: radial-gradient(ellipse at 75% 15%,#ffeb89,#ff8e4a 21%,#fa5da6 42%,#443cbe 70%,#57e0df);
+  }
+  .hero-stage { isolation: isolate; position: relative }
+  .hero .small-rule { width: 42px; height: 2px; background: var(--ink) }
+  .hero { padding-block: clamp(42px,6vw,88px) clamp(35px,5vw,73px) }
+  .hero h1 { font-weight: 650; letter-spacing: -.055em; line-height: 1.07 }
+  .hero .eyebrow { color: var(--muted); letter-spacing: .12em }
+  .hero .portrait { width: 94%; max-width: 470px }
+  .hero .portrait picture { border-radius: 32px }
+  .hero-actions .button, .contact-inner .button {
+    border-radius: 40px; padding: 14px 23px; font-size: 14px; justify-content: center;
+  }
+  .hero .button-primary { background: var(--ink); border-color: transparent; gap: 14px }
+  .hero .button-primary::after { content: '↓'; font-size: 17px; line-height: 1 }
+  .hero .button-primary:hover { background: #414144 }
+  .hero .button-secondary { border-color: #bdbdc2 }
+  .hero .button-secondary:hover { background: var(--surface) }
+  .work-heading h2, .expertise .section-heading h2, .contact-section h2 {
+    font-size: clamp(32px,3.8vw,52px); letter-spacing: -.05em; text-wrap: balance;
+  }
+  .project-card.case-row { --card-surface: white }
+  .project-card--roadmap { --art-surface: #151622 }
+  .project-card--international { --art-surface: linear-gradient(135deg,#fff3e0,#ffe9f4) }
+  .project-card--priorities { --art-surface: linear-gradient(135deg,#dff9f9,#eeeaff) }
+  .project-heading .case-client { color: var(--muted); font-weight: 600 }
+  .strategy-steps>li:not(:last-child)::after { background: #89898e }
+  .strategy-steps>li:first-child::before { background: #67e1ea }
+  .strategy-steps>li:nth-child(2)::before { background: #ff84c7 }
+  .strategy-steps>li:last-child::before { background: #ffcb7a }
+  .reporting-flow strong { color: #ae3a58 }
+  @supports (background-clip: text) {
+    .strategy-steps .result-value {
+      background: linear-gradient(105deg,#6de1ec,#e29cff 35%,#ff948a 60%,#ffe78e 78%);
+      background-clip: text;
+      color: transparent;
+    }
+  }
+  .prioritisation-graphic { --line: #acbacd; --blue: #4843ad }
+  .project-card .case-story { border-top: 1px solid var(--line) }
+  .project-card .project-trigger:hover .project-arrow { background: #454549; border-color: white; color: white }
+  .expertise-section { background: #171719; --muted: #d2d2d7; --line: #49494e; --blue: #f5f5f7; --ink: white; color: white }
+  .expertise .section-heading h2 { color: white }
+  .expertise.section { padding-block: clamp(52px,7vw,100px) }
+  .expertise .section-heading { margin-bottom: 44px }
+  .expertise-grid { row-gap: 38px }
+  .expertise-grid article { display: flex; flex-direction: column; align-items: flex-start; padding-top: 24px }
+  .expertise-grid h3 { font-size: 20px; font-weight: 650 }
+  .expertise-grid p { margin-bottom: 22px }
+  .expertise-grid .project-link { margin-top: auto; text-decoration-color: #919196 }
+  .expertise-grid .project-link:hover { color: white; text-decoration-color: white }
+  .credentials-section { background: var(--surface) }
+  .credentials-section .credentials { background: transparent }
+  .foundation-section .experience-client, .credentials-section .education-institution { color: var(--blue); font-weight: 650 }
+  /* Decorative photograph: https://images.unsplash.com/photo-1486406146926-c627a92ad1ab */
+  .contact-section {
+    background: linear-gradient(90deg,#141416 0%,#141416 40%,transparent 80%),
+                url('/images/architecture.jpg') right center / 64% auto no-repeat, #141416;
+  }
+  .contact-inner { display: flex; flex-direction: column; align-items: flex-start; padding-block: clamp(64px,8vw,120px); gap: 32px }
+  .contact-inner h2 { max-width: 17ch }
+  .contact-inner>.button { margin: 0; background: white; color: var(--ink); gap: 18px }
+  .contact-inner>.button:hover { background: #dedee2 }
+  .contact-inner>.button:focus-visible { outline-color: white }
+  @media(max-width:1000px) {
+    .hero .button-secondary { background: white }
+    .hero .portrait { width: min(100%,390px); justify-self: center }
+    .contact-section { background-size: cover,cover; background-position: center }
+    .contact-inner h2 { max-width: 14ch }
+  }
+  @media(max-width:600px) {
+    .contact-section { background-image: linear-gradient(90deg,#101012eb,#10101299),url('/images/architecture.jpg') }
+    .hero-actions .button { padding: 13px 15px; gap: 8px; font-size: 13px }
+  }
+  @media(max-width:400px) {
+    .hero-actions .button { width: 100% }
+  }
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  .project-composition { background-size: 130% 130%; background-position: center; transition: background-position .8s ease }
+  .project-card:is(:hover,:focus-within) .project-composition { background-position: 90% 90% }
+  .project-card:is(:hover,:focus-within) :is(.strategy-steps>li,.reporting-flow li+li)::before { animation: pulse .7s ease }
+  .project-card:is(:hover,:focus-within) li:nth-child(2)::before { animation-delay: .12s }
+  .project-card:is(:hover,:focus-within) li:nth-child(3)::before { animation-delay: .24s }
+  .project-card:is(:hover,:focus-within) .domain-node {
+    transform-box: fill-box; transform-origin: center; animation: pulse .55s ease;
+  }
+  .project-card:is(:hover,:focus-within) .domain-node:nth-of-type(even) { animation-delay: .14s }
+  @keyframes pulse { 50% { transform: scale(1.45) } }
+}
+
+.contact-email {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  max-width: 100%;
+  color: white;
+  font-size: clamp(16px,2vw,24px);
+  text-decoration: underline;
+  text-underline-offset: .24em;
+  overflow-wrap: anywhere;
+}
+.contact-email:hover { color: #b6f3ff }
+.contact-email:focus-visible { outline-color: white }
+@media screen and (max-width: 960px) {
+  .site-header nav { column-gap: 12px }
+}
+@media screen and (max-width: 700px) {
+  .site-header nav { display: grid; grid-template-columns: repeat(3,max-content); justify-content: space-between; gap: 0 8px }
+  .site-header nav a { min-height: 44px; justify-self: start }
+}
+@media screen and (max-width: 360px) {
+  .site-header nav, .site-header nav .nav-cv { font-size: 12px }
+}
+
+@media screen {
+  .hero h1 { font-size:clamp(34px,3.55vw,52px); text-wrap:balance }
+  .hero .hero-description { font-size:clamp(17px,1.35vw,20px); line-height:1.55; max-width:59ch; color:#373741 }
+  .hero .portrait { width:80%; max-width:330px; justify-self:center }
+  .project-visual:is(.project-visual--international,.project-visual--roadmap) { height:auto; min-height:310px; display:grid; align-items:center }
+  .project-visual .reporting-flow { height:auto; padding-block:6px }
+  .reporting-flow li+li::before { display:none }
+  .reporting-flow li+li { margin-top:12px }
+  .project-visual .strategy-steps { grid-template-rows:none; height:auto; gap:14px; padding-block:10px }
+  .strategy-steps>li:not(:last-child)::after { height:calc(100% + 4px) }
+  .strategy-steps>li:nth-last-child(2)::after { height:calc(100% + 30px) }
+  @media(max-width:700px) {
+    .hero .portrait { max-width:260px }
+    .project-visual .strategy-steps>li { padding-left:22px; font-size:15px }
+    .strategy-steps .result-value { font-size:clamp(46px,14vw,60px) }
+    .strategy-steps>.project-result::before { top:22px }
+    .strategy-steps>li:nth-last-child(2)::after { height:calc(100% + 18px) }
+  }
+}
+
+@media screen and (max-width:700px), screen and (max-width:940px) and (max-height:500px) and (pointer:coarse) {
+  .site-header .header-inner { min-height:60px; padding-block:8px; gap:0 }
+  .site-header .header-inner .brand { width:auto; min-height:44px; display:flex; align-items:center }
+  .hero-stage .flow { height:180px; mask-image:linear-gradient(transparent,rgba(0,0,0,.12) 48%,rgba(0,0,0,.2) 85%,black) }
+  .phone-menu:not([hidden]) {
+    display:flex; align-items:center; gap:9px; min-height:44px; padding:0 6px;
+    border:0; background:none; color:var(--ink); font:inherit; font-size:15px; font-weight:600;
+  }
+  .phone-menu::after { content:''; width:17px; height:7px; border-block:1.6px solid currentColor }
+  .phone-menu[aria-expanded=true]::after { height:0; border-bottom:0 }
+  .phone-menu:not([hidden])[aria-expanded=false] + nav { display:none }
+  .phone-menu[aria-expanded=true] + nav {
+    position:absolute; inset:100% 0 auto; display:grid; grid-template-columns:1fr 1fr;
+    background:white; padding:10px 6vw 18px; gap:4px 12px; box-shadow:0 15px 20px #11122414;
+    max-height:calc(100dvh - 61px); overflow:auto;
+  }
+  .phone-menu + nav a { min-height:44px; font-size:14px; justify-self:start }
+  .hero.container { display:grid; grid-template-columns:1fr clamp(72px,21vw,100px); gap:12px; padding-block:22px 26px }
+  .hero .hero-copy { display:contents }
+  .hero .portrait { grid-area:1/2; width:100%; align-self:center }
+  .hero .portrait picture { aspect-ratio:1; border-radius:50% }
+  .hero .portrait img { object-position:50% 30% }
+  .hero .eyebrow { grid-area:1/1; margin:0; align-self:center; font-size:11px; line-height:1.55 }
+  .hero .small-rule { display:none }
+  .hero h1,.hero .hero-description,.hero .hero-actions { grid-column:1/-1; margin:0 }
+  .hero h1 { font-size:clamp(29px,8.2vw,38px) }
+  .hero .hero-description { font-size:16px; line-height:1.5 }
+  .hero .hero-actions { display:flex; gap:8px; margin-top:6px; flex-wrap:wrap }
+  .hero .hero-actions .button { width:auto; flex:1 0 auto; padding:12px 9px; min-height:46px; font-size:13px }
+  .hero .button-primary::after { display:none }
+  .project-card .project-heading { padding:18px 18px 0 }
+  .project-card .project-heading h3 { font-size:clamp(23px,6.3vw,28px); margin:7px 0 16px }
+  .project-card .project-composition { padding:10px 16px }
+  .project-card .project-visual { min-height:0; height:auto }
+  .project-card .strategy-steps { gap:10px; padding:3px 0 }
+  .project-card .strategy-steps>li { font-size:15px; line-height:1.35; padding-left:20px }
+  .project-card .strategy-steps>li::before { top:6px }
+  .project-card .strategy-steps>li:not(:last-child)::after { top:16px; height:100% }
+  .project-card .strategy-steps>li:nth-last-child(2)::after { height:calc(100% + 15px) }
+  .project-card .strategy-steps>.project-result::before { top:21px }
+  .project-card .strategy-steps .result-value,.project-card .reporting-flow strong { font-size:46px }
+  .project-card .reporting-flow { font-size:15px; gap:6px }
+  .project-card .reporting-flow li+li { margin:0 }
+  .project-card .reporting-flow .report-icon { height:54px }
+  .project-card .project-visual--priorities svg { height:145px }
+  .project-card .project-facts { margin:16px 18px 74px; gap:6px }
+  .project-card .project-facts li { font-size:15px; line-height:1.45 }
+  .project-card .project-trigger { padding:14px 18px; align-items:flex-end; justify-content:space-between }
+  .project-trigger [data-toggle-label] {
+    position:static; width:auto; height:auto; clip:auto; clip-path:none; margin:0;
+    font-size:15px; font-weight:600; line-height:44px; color:var(--ink);
+  }
+  .project-trigger .project-arrow { width:44px; height:44px }
+  .project-card .case-panel { scroll-margin-top:72px }
+  .expertise-grid .project-link { display:inline-flex; align-items:center; min-height:44px; margin-top:4px }
+}
+
+@media screen {
+  .project-trigger.case-toggle { justify-content:space-between }
+  .project-trigger [data-toggle-label] { color:var(--ink); font-size:15px; font-weight:600; line-height:44px }
+  .credentials-grid h3 { font-size:clamp(20px,1.65vw,25px); letter-spacing:-.03em; margin:0 0 18px }
+  .credentials-grid .education-entry + div:not(.education-entry),
+  .technical-skills .technical-groups + h3 { margin-top:32px; border-top:1px solid var(--line); padding-top:24px }
+  .credentials-grid .technical-groups dt { font-size:16px; font-weight:600 }
+  .credentials-grid .technical-groups dd { margin-top:3px }
+  .credentials-grid .certification-list { display:grid; gap:9px; margin:0 }
+  .credentials-grid .certification-list li { margin:0 }
+  .credentials-grid .leadership-contributions { margin-top:12px }
+  .leadership-contributions .roles { gap:28px 48px }
+  .leadership-contributions .roles h4 { font-size:18px; letter-spacing:-.02em }
+  .roles article p:last-child { margin-top:10px; max-width:58ch }
+}

@@ -1,23 +1,22 @@
-# Narjiss Berrazi — portfolio
+# Narjiss Berrazi — Data & AI transformation portfolio
 
-An editorial, light-mode Astro + TypeScript portfolio focused on AI transformation, governance, and change & adoption. This first phase contains the complete responsive homepage. Work and About in the navigation currently move to homepage sections. Dedicated pages, case studies and interactive synthetic demonstrations belong to later phases.
+A one-page Astro + TypeScript portfolio for a Data & AI Transformation Specialist. The refined V10 keeps the large rounded cards, typography, palette and inline interaction while removing long preview copy. Each card has one scope indicator, two supporting facts and a project-specific graphic. Expanded stories use The Challenge, My Contribution and The Outcome. Verified facts and both original Flemish introduction paragraphs are preserved; hero, remaining sections, portrait and CV remain unchanged.
 
-## Publish using your browser
+## Browser review and publication
 
-1. Create a free account at [GitHub](https://github.com), or use your existing account.
-2. Create a repository, for example `narjiss-portfolio`. You can also use the existing repository. A `.github.io` repository name does not require GitHub Pages hosting.
-3. Use **Add file → Upload files** to upload this project's source folders and root configuration files. Keep the folder structure. Include `public`, `src`, `scripts`, `package.json`, `package-lock.json`, `astro.config.mjs`, `tsconfig.json`, `vercel.json`, and the documentation. Do not upload `node_modules`, `dist`, `.astro`, attachments, source CV documents or secret files. The project fits within GitHub's normal browser file limits.
-4. Create a free account at [Vercel](https://vercel.com) and connect GitHub.
-5. Choose **Add New → Project** and import the repository. Select Astro if it is not detected automatically. Use `npm run build` as the build command and `dist` as the output directory. Leave the root directory at the repository root.
-6. Deploy. Vercel assigns an available URL; no specific subdomain is assumed.
-7. For future updates, edit content files on GitHub, commit changes, and Vercel automatically rebuilds. See `CONTENT-GUIDE.md`.
-8. Add a custom domain later in Vercel's project settings if desired.
+Repository: `narontheweb/narjissberrazi.github.io`, connected to Vercel.
 
-No paid infrastructure, database, API key, or authentication is required. The homepage is static and uses native expandable rows for the secondary experience summaries.
+1. Open the portfolio project in [Vercel](https://vercel.com/dashboard).
+2. Select `v10-prototype` in [Deployments](https://vercel.com/narontheweb/narjissberrazi-github-io/deployments) and click **Visit**. The actual preview website URL ends in `.vercel.app`; deployment reachability must be checked in Vercel when cloud network access is blocked.
+3. Review the updated captures: [desktop cards](review/v10/desktop-work.png), [mobile card](review/v10/mobile-card.png), [expanded desktop](review/v10/desktop-expanded.png), [expanded mobile](review/v10/mobile-expanded.png), [banking story](review/v10/banking-expanded.png), [AI story](review/v10/ai-expanded.png), [full desktop](review/v10/desktop.png) and [full mobile](review/v10/mobile.png). Verify the three-section stories and original AI introductions, then test Enter/Space, touch and reduced motion.
+4. Merge into production `main` only after owner review/approval. Vercel automatically builds production from `main`.
+5. Use a new preview branch for substantial later changes. Routine edits are explained in `CONTENT-GUIDE.md`.
 
-## Optional local Git workflow
+A new Vercel project uses Astro, repository root, `npm run build` and output `dist`. The `.github.io` repository name does not require GitHub Pages hosting. No paid infrastructure, database, backend, authentication service or API key is needed.
 
-Use Node.js 22.12+ or 24 LTS, and npm. In the project folder:
+## Optional local workflow
+
+Use Node.js 22.12+ or 24 LTS:
 
 ```sh
 npm ci
@@ -27,33 +26,36 @@ npm run build
 npm run dev
 ```
 
-`npm run dev` starts the development server on port 4321. `npm run preview` serves the production build. Commit source and assets; leave generated build and dependency directories ignored. Connect that GitHub repository to Vercel as described above.
+Development defaults to port 4321; `npm run preview` serves the static build. Check the actual ready message if a requested port is already occupied. In Codex cloud, set `ASTRO_TELEMETRY_DISABLED=1` before Astro commands and use `npm ci --cache /workspace/.npm` to avoid restricted home-directory writes. Use the existing isolated checkout; do not create a worktree unless requested.
 
-## Files
+## Content architecture
 
-- `src/data/profile.json`: editable professional copy, contact details, sectors and future About-page supporting content.
-- `src/content/cases/*.md`: featured work summaries and metadata.
-- `src/content/experience/*.md`: additional consulting experience.
-- `src/content.config.ts`: content schema validation.
-- `src/pages/index.astro`: homepage composition.
-- `src/components/`: navigation, footer and CV availability logic.
-- `src/styles/global.css`: responsive design tokens and print styles.
-- `public/images/`: original portrait and optimised variants.
-- `scripts/prepare-assets.mjs`: image-format conversion and locally hosted Manrope font preparation.
+- `src/data/profile.json`: unchanged hero, four keywords, capability titles and credentials; capability descriptions are shorter without changing their scope.
+- `src/content/cases/*.md`: original approved fields retained, with concise `preview` and `story` fields. The original AI summary/context render verbatim in the expanded story.
+- `src/content/experience/*.md`: three static supporting engagements with concise descriptions.
+- `src/content/focus/assignment.md`: retained as hidden source data; the page does not import or render a focus section.
+- `src/components/ProjectCard.astro`: whole-card native button and a title/client/scope/two-fact preview without summaries or focus lists.
+- `src/components/ProjectVisual.astro`: a 31-entity coordination network, 40-of-~300 prioritisation/8-domain schematic and strategy → governance → roadmap flow. Positions are not geography or actual reporting relationships.
+- `src/components/CaseExpansion.astro`: three concise story sections with short action groups and qualified outcomes; no repeated deliverable list.
+- `src/styles/prototype.css`: scoped hero, card and compact-expertise styles using existing colour tokens.
+- `src/scripts/portfolio.ts`: single-open accordion, reading-position preservation, user-scroll interruption, short reveals, scrollspy and optional image preview.
+- `public/cv/Narjiss_Berrazi_CV.pdf`: the only public CV asset, byte-for-byte identical to the supplied final `NarjissBerrazi_CV.pdf` for V8. Navigation and hero download the same PDF.
+- `QA-REPORT.md`: observed checks and deployment limits.
 
-## Publication checklist
+## Interaction and layout
 
-- Supply the approved one-page PDF at `public/cv/Narjiss_Berrazi_CV.pdf`. Until then, the site says **CV forthcoming**; it never links to a missing PDF. The PowerPoint source is not a public CV and must not be uploaded.
-- Keep client work anonymised. No source CV, client logos, original dashboards or internal documents should enter the repository.
-- Review the public copy, metric qualifications, desktop/mobile layouts, contact links and portrait.
-- Work and About are homepage anchors in this phase. The Decision Studio is explicitly a concept in development.
+Each card's complete overview is one native button, without nested controls. Clicking the title, composition or circular arrow expands the original details below it on the same page. Enter and Space work natively; aria-expanded/controls, labelled regions and visible focus remain. Opening another card closes the previous one. No project route, new tab or case modal is created.
 
-## Privacy
+The activated card retains focus and reading position during the existing 240ms reflow. Direct scrolling interrupts it; reduced motion is immediate. Main body copy stays 16px. Preview copy decreases from 237 to 64 words across the three cards. The report/assurance outcome, qualified annualised impact and ongoing AI learning rollout appear in the expanded stories rather than being stacked onto previews.
 
-The site uses a `noindex,nofollow,noarchive` meta tag, a disallow-all `robots.txt`, and an `X-Robots-Tag` response header on Vercel. These reduce indexing; the URL is still public and anyone with it can access the site. Do not publish confidential data.
+The order remains hero/expertise keywords, Selected Work, Core Expertise, Broader Data & Analytics Experience, Education, Skills & Credentials, contact/footer. Mobile previews stack heading, graphic and two facts. Redundant Work/Core introductions and repeated labels are removed. The header, broader experience, credentials, leadership and footer are unchanged. Graphics illustrate verified scope/process; they are not maps, dashboards or client deliverable reproductions.
 
-Analytics is not installed in this foundation phase. Enable Vercel Web Analytics in a later phase if desired; no advertising trackers, session replay or fingerprinting should be added.
+## Privacy and confidentiality
 
-## Design and accessibility
+Use approved generic organisation labels only. KPMG is the employer. CSRD assurance is described accurately as external limited assurance; the application is credited as co-built with the client's local IT team. The bank impact is an annualised simulation for the 40 prioritised issues. Do not publish client identities, internal documents, original dashboards, individual stakeholders or procurement details.
 
-Locally hosted Manrope, a warm neutral background, charcoal text and steel-blue accents. Semantic headings, keyboard focus states, a skip link, native disclosures, reduced-motion support and print styles are included. The image is format-converted without facial retouching; its editorial crop is CSS only. Case-study layouts and standalone About print designs will be validated when those pages exist.
+Noindex meta, disallow-all robots.txt and Vercel X-Robots-Tag reduce indexing; they do not make the URL private. No analytics, advertising trackers, fingerprinting, session replay or live AI model is installed. Internal source documents and older CV assets are not included in the build. The review screenshots are captures of this website, stored outside public build assets.
+
+## CV source clarification
+
+V9 references a final Word CV, but that file was not attached. The earlier V7 Word file predates the supplied final V8 PDF and is not used to roll back newer facts. V9 keeps the final V8 PDF unchanged and preserves its wording for the co-built CSRD reporting application. Verification against a newer final Word source remains outstanding. The Belgian-based team clarification comes explicitly from the V9 brief.

@@ -1,0 +1,101 @@
+---
+interface Props {
+  evaluation?: boolean;
+  composition: 'international' | 'priorities' | 'roadmap';
+  preview: {value:string;label:string};
+}
+const { composition, preview, evaluation } = Astro.props;
+const issues = Array.from({length:300},(_,i)=>({
+  x:220+((i%20)-9.5)*(17-Math.floor(i/20)*.77),
+  y:120+Math.floor(i/20)*8,
+  prioritised:i>=260
+}));
+const domains = Array.from({length:8},(_,i)=>68+i*(304/7));
+---
+{evaluation ? (
+  <details class="evaluation">
+    <summary>Technology evaluation framework</summary>
+    <div class="criteria">
+      <div>
+        <strong>Business criteria</strong>
+        <ul><li>Implementation costs</li><li>International usability</li><li>Regulatory & ESRS coverage</li></ul>
+      </div>
+      <div>
+        <strong>Technology criteria</strong>
+        <ul><li>IT infrastructure integration</li><li>Data collection & automation</li><li>Auditability & traceability</li></ul>
+      </div>
+    </div>
+    <ol><li>3 shortlisted platforms</li><li>Management decision</li><li>Implementation</li></ol>
+  </details>
+) : (
+<div class:list={['project-visual',`project-visual--${composition}`]}>
+  {composition==='international' && <>
+    <ol class="reporting-flow" aria-label="ESG reporting outcome">
+      <li><strong>{preview.value}</strong> {preview.label}</li>
+      <li>
+        <svg class="report-icon" viewBox="0 0 90 76" aria-hidden="true">
+          <g fill="#fff" stroke="currentColor" stroke-width="1.6">
+            <rect x="15" y="12" width="46" height="57" rx="4" transform="rotate(-9 38 40)"/>
+            <rect x="24" y="5" width="46" height="60" rx="4"/>
+            <path d="M32 16h29M32 22h19"/>
+          </g>
+          <path class="bars" stroke="currentColor" stroke-width="5" d="M35 54V43M44 54V36M53 54V30"/>
+          <circle cx="67" cy="55" r="13" fill="currentColor"/>
+          <path class="tick" fill="none" stroke="white" stroke-width="3" d="m60 55 5 5 9-10"/>
+        </svg>
+        One consolidated sustainability report</li>
+      <li>Passed external limited assurance</li>
+    </ol>
+  </>}
+  {composition==='priorities' && <>
+    <div class="project-result"><strong class="result-value">{preview.value}</strong><span class="result-label">{preview.label}</span></div>
+    <p class="estimate">Based on simulated time savings and avoided regulatory fines.</p>
+    <svg class="prioritisation-graphic" viewBox="0 76 440 264" aria-hidden="true" focusable="false">
+      <text x="34" y="100">~300 issues</text>
+      <text x="304" y="237">40 priorities</text>
+      {issues.map(issue=><circle cx={issue.x} cy={issue.y} r="2.5" class:list={['issue-mark',{'is-prioritised':issue.prioritised}]} />)}
+      <path d="M220 248v48M68 296h304" class="governance-link" />
+      {domains.map(x=><><path d={`M${x} 296v22`} class="governance-link" /><circle cx={x} cy="322" r="5" class="domain-node" /></>)}
+    </svg>
+  </>}
+  {composition==='roadmap' && <>
+    <ol class="strategy-steps" aria-label="From generative AI use to a funded roadmap">
+      <li>Growing use of generative AI</li>
+      <li>Defined rules and responsibilities</li>
+      <li>Ranked use cases by value and risk</li>
+      <li>Presented costs and expected returns</li>
+      <li class="project-result"><strong class="result-value">{preview.value}</strong><span class="result-label">{preview.label}</span></li>
+    </ol>
+  </>}
+</div>
+)}
+<style>
+  .evaluation summary { cursor:pointer; padding-block:10px; font-size:15px; border-block:1px solid var(--line); align-items:center }
+  .evaluation summary::after { content:"+"; font-size:20px; line-height:1 }
+  .evaluation[open] summary::after { content:"−" }
+  .report-icon { position:static; display:block; width:80px; height:68px; margin:0 auto 6px; color:#aa3454 }
+  @media (prefers-reduced-motion:no-preference) {
+    .bars { transform-origin: center bottom; transform-box:fill-box }
+    :global(.project-card:is(:hover,:focus-within)) .bars { animation: rise-bars .65s ease-out both }
+    :global(.project-card:is(:hover,:focus-within)) .tick { stroke-dasharray:24; animation: sign-off .45s .55s both }
+    @keyframes rise-bars { from { transform:scaleY(.04) } }
+    @keyframes sign-off { from { stroke-dashoffset:24 } to { stroke-dashoffset:0 } }
+  }
+  .evaluation { margin: 10px 0 0; color: var(--navy); font-size: 15px; font-weight: 650 }
+  .evaluation { container-type:inline-size }
+  .criteria { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-block:16px }
+  .criteria ul,.evaluation ol { list-style:none; margin:0; padding:0 }
+  .criteria li { font-size:14px; line-height:1.45; color:var(--muted); font-weight:450; margin-top:8px }
+  .evaluation ol { display:flex; flex-wrap:wrap; gap:4px 10px; padding-top:10px; border-top:1px solid var(--line); font-size:13px }
+  .evaluation ol li+li::before { content:"→"; margin-right:8px }
+  @container (max-width:315px) { .criteria { grid-template-columns:1fr } }
+  .prioritisation-graphic text { fill: var(--navy); font-size: 19px; font-weight: 600 }
+  @media screen {
+    .project-visual--priorities { display: flex; flex-direction: column; justify-content: center; gap: 8px }
+    .project-visual--priorities .project-result { position: static; justify-content: center }
+    .project-visual--priorities .result-value { font-size: clamp(42px, 5vw, 64px); white-space: nowrap }
+    .project-visual--priorities .result-label { max-width: 13ch; font-size: 15px }
+    .project-visual--priorities .estimate { margin: 0 auto; max-width: 38ch; text-align: center; font-size: 14px; line-height: 1.4 }
+    .project-visual--priorities svg { position: static; min-height: 0; height: 185px }
+  }
+</style>

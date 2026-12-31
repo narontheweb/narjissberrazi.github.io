@@ -1,54 +1,54 @@
-# Update the portfolio
+# Update the refined V10 prototype
 
-Normal content changes use simple text files. On GitHub, open the file, click the pencil, make the edit, then **Commit changes**. Vercel rebuilds automatically. Keep quotation marks, commas and the surrounding structure intact in JSON; a build failure usually points to the line to correct.
+Work on the existing `v10-prototype` branch. Do not change production without owner approval. This refinement reduces preview/story repetition while preserving verified facts, scope distinctions and the original Flemish introduction. Keep JSON punctuation and Markdown `---` markers intact.
 
-## Headline, title and biography
+## Content and page order
 
-Open `src/data/profile.json`:
+`src/data/profile.json` retains the hero, four expertise keywords, six capability titles, credentials, languages, leadership and contact data. Capability descriptions are shorter versions of the same scope; do not imply engineering ownership. Stored Work/Core introduction fields remain for reference but are not rendered.
 
-- `title`: the professional title used in the header copy, hero eyebrow and footer.
-- `headline`: the main homepage headline. `headlineAccent` identifies the exact words to emphasise in blue; those words must appear in `headline`.
-- `hero`: the introductory paragraph.
-- `descriptor`: the small secondary positioning line.
-- `aboutHeadline` and `about`: the homepage About introduction.
-- `technical`: the supporting technical-credibility statement.
-- `expertise`, `principles`, and `progression`: edit the existing title/text pairs or list items.
+Page order stays hero/keywords, Selected Work, Core Expertise, broader experience, credentials and contact/footer. The photograph, palette, type family, body size, remaining sections and CV are unchanged. Do not restore redundant introductory copy, focus-area lists or numerous badges to reduce whitespace.
 
-## Work and metrics
+## Card previews
 
-Open the matching file in `src/content/cases/`. The content between `---` markers controls the homepage summary:
+The three case files retain all original approved frontmatter fields for provenance. Their new presentation fields drive the current UI:
 
-- `title`, `client`, `summary`: public project copy. Use only anonymised client labels.
-- `evidence`: a concise, approved metric or evidence statement.
-- `evidenceNote`: a necessary qualification.
-- `tags`: short expertise labels.
-- `order`: display order. AI governance should remain first.
-- `tier`: `primary`, `independent`, or `leadership`. Keep one leadership entry in this first-phase layout.
+- `preview.value`, `preview.label`: one prominent result or scope indicator.
+- `preview.facts`: at most two short supporting facts, enforced by the schema.
+- `title`, `clientLabel`: the original title and anonymised organisation.
 
-The text below the second `---` is retained as narrative content for later detailed pages; it does not currently appear on the homepage.
+Only these appear with the graphic and circular arrow. No long summary, sector/index metadata, evidence heading or focus list belongs in the collapsed preview. The button's action label remains available to assistive technology without adding visible text.
 
-Never imply that the €11M estimate covers all ~300 Data Quality issues: it applies only to the 40 prioritised issues. Do not add AI to that engagement. Keep the wording “led key parts” of the banking transformation. Future AI responsibilities and demonstrations must remain labelled as future work.
+`ProjectVisual.astro` illustrates verified facts: 31 reporting-entity nodes; 40 highlighted issues in an approximately 300-issue pool with 8 domain nodes; and strategy → governance → a 2-year roadmap. Positions are conceptual, not geography or actual reporting lines. Do not add named countries, real-system screens, invented relationships or client deliverable replicas. If a validated count changes, update its graphic and count checks together.
 
-To add another featured summary, copy a case Markdown file, give it a new filename and a unique `order`, and edit its content. It appears automatically. Detailed case pages are a later phase.
+## Three-part stories
 
-## Additional consulting experience
+`CaseExpansion.astro` renders exactly The Challenge, My Contribution and The Outcome:
 
-Edit the Markdown files in `src/content/experience/`. Change the `title`, anonymised `client`, `tags`, and `order` above the second `---`. Change the paragraph below it to update the expandable summary. To add experience, copy an existing file and give it a unique filename and order.
+- `story.challenge`: one concise paragraph. If absent, the original `context` is used verbatim.
+- `story.preserveIntroduction`: true for AI, displaying its original `summary` verbatim in My Contribution. Both original Flemish paragraphs must remain unchanged wherever displayed.
+- `story.actions`: at most three short title/description groups, rendered as an unboxed definition list rather than a long bullet list.
+- `story.outcome`: value, label, optional explanatory note and optional secondary lead/detail. Keep essential qualifiers immediately alongside the metric.
 
-## LinkedIn, email and CV
+Original summary/context/challenge/contribution/evidence/deliverable fields are retained, not all displayed again. Avoid repeating preview facts in the story unless required for accuracy or the protected introduction. Necessary examples are the 40-issue scope beside the banking estimate and the verbatim AI introduction.
 
-Change `linkedin` and `email` in `src/data/profile.json`. Use the full `https://` LinkedIn address. Never use internal employer contact information.
+Maintain these boundaries:
 
-Upload the approved one-page CV PDF as `public/cv/Narjiss_Berrazi_CV.pdf`, with that exact filename. The download links become available on the next build. Replace that file to update the CV. Never upload the internal KPMG PowerPoint as the CV.
+- **CSRD:** 11-person team led in Belgium, 12-month workstream, 31 entities/30+ countries and 100+ stakeholders. The ~200-page report passed external limited assurance. The application was co-built with client local IT, linking ESRS requirements to reporting across all datapoints. Templates, entity guidance, evidence processes, ownership and reporting routines remain part of the contribution.
+- **Banking:** ECB/NBB and BCBS 239 / RDARR context; core team 7, 8 domains and approximately 8 months ongoing. Forty of ~300 issues prioritised using 80/20 and impact sizing. The ~€11M is an estimated combined annualised impact across those 40 issues, simulated from time savings/avoided fines, not realised savings. Approximately half are resolved. Preserve 90 users trained, roles, governance councils, Jira/Collibra and monthly Data Board/Audit Committee KPIs.
+- **AI:** approximately 1,200 employees, engagement team 8 over approximately 12 months. Ten use cases assessed/prioritised on value, feasibility, risk and readiness; 12-person cross-functional group chaired/facilitated. Strategy/TOM/EU AI Act governance and a 2-year roadmap approved by the Managing Director with funding secured. Learning has four parts—fundamentals, fluency, Microsoft Copilot, Copilot Studio—and is rolling out to approximately 300 office-based employees. Do not claim implementation of all ten use cases or completed/personal training of all employees.
 
-## Portrait
+## Interaction and presentation
 
-Replace `public/images/narjiss-berrazi-headshot.jpeg` with the actual professional portrait. Keep the filename. Run `npm run assets` to regenerate WebP and AVIF, then commit all three image files. If working only through GitHub, upload pre-converted WebP and AVIF files with the same base name alongside the JPEG. Do not replace only the JPEG while leaving older optimised versions. Vercel can regenerate variants during the build with `npm run assets && npm run build` if you prefer browser-only updates.
+The same whole-card native button, circular arrow, aria-expanded/controls and labelled inline region are retained. Enter/Space and touch work; opening one card closes the previous one. Expanded narrative is a sibling of the clickable overview. Do not add project pages, new windows or modal case views.
 
-## Certifications, languages, education and sectors
+`src/styles/prototype.css` retains the rounded frames, typography and paper/stone/white/blue/navy tokens. Body text remains 16px. Use whitespace, short action groups and selective emphasis; do not solve density by shrinking body copy. Keep reading-position preservation, user-scroll interruption and immediate reduced-motion behavior.
 
-Edit `certifications`, `languages`, `education`, and `sectors` in `src/data/profile.json`. Sectors appear on the homepage; keep Corporates first. Certifications, languages and education are structured content for the standalone About page in a later phase. They are intentionally not promoted to a large homepage section.
+## CV and confidentiality
 
-## Before committing
+`public/cv/Narjiss_Berrazi_CV.pdf` remains the one public CV asset. Navigation and hero use the same path. It is unchanged from the final supplied PDF, SHA-256 `ff314ef79c5e1973b2f7ad571ef2cabef7c59cae3a3eef8f0bd0d03a0fa8c050`. Do not reconstruct or rewrite the CV. Original source documents stay outside the repository.
 
-Read the text for accuracy and confidentiality. Preview on phone and desktop. Check that all figures retain their qualifications and that the site still clearly presents AI transformation, governance, and adoption. Avoid dates or claims of formal promotions unless approved.
+Keep approved generic client labels and the factual footer confidentiality line. No actual client identities, internal screenshots, fabricated deliverables or claims of published example assets belong in public content. Retained legacy visual slots do not render in the new story template. Noindex reduces indexing; it does not make a URL private.
+
+## Review
+
+Run `npm run check` and `npm run build`. Check preview limits, graphic counts, the three story headings, verbatim AI text, numerical/scope coverage, financial qualifiers, keyboard/touch, motion preferences, scrollspy and both CV links. Compare original case fields and unrelated sections to the initial V10 commit. Refresh desktop/mobile and expanded screenshots under `review/v10/`, outside public build assets. Do not deploy production.

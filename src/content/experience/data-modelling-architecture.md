@@ -1,7 +1,13 @@
 ---
-title: Data Modelling & Architecture
-client: Flemish Public-Sector Agency
+title: Data Modelling & Platform Migration
+clientLabel: Flemish Social Services Agency
+sector: Public Sector
 order: 1
-tags: ["Data Modelling", "Architecture", "Analytics Enablement"]
+description: Defined business requirements and the target data model for a migration to Databricks. Helped 13 core team members adopt Power BI over six months.
+tags:
+- Requirements
+- Target Data Model
+- Migration Coordination
+- Reporting
+- Power BI Enablement
 ---
-Supporting data modelling and data architecture initiatives in a public-sector environment while strengthening practical analytics capability through user workshops.
