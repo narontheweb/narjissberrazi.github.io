@@ -1,2 +1,8 @@
+User-agent: LinkedInBot
+Allow: /$
+Allow: /?
+Allow: /linkedin-preview.png
+Disallow: /
+
 User-agent: *
 Disallow: /
