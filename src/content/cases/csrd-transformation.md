@@ -7,22 +7,23 @@ preview:
   value: '31'
   label: reporting entities
   facts:
-  - Led an 11-person team in Belgium and coordinated 100+ international stakeholders.
+  - As Project Manager and Scrum Master, I led an 11-person team in Belgium and coordinated 100+ international stakeholders.
   - Conducted a technical vendor assessment and co-developed the ESG reporting application with the client's IT team.
 story:
-  challenge: The EU’s Corporate Sustainability Reporting Directive (CSRD) required the group to consolidate sustainability data from 31 entities across more than 30 countries. The group needed a platform and a common process that would let auditors trace each figure back to its source.
+  challenge: To meet the EU’s Corporate Sustainability Reporting Directive (CSRD), the group needed to combine data from 31 reporting entities into one sustainability report. Auditors had to be able to trace each figure back to its source.
   actions:
-  - title: Technology assessment & selection
-    description: Assessed three shortlisted ESG platforms through vendor demonstrations using six business and technology criteria. Ranked the options and documented the trade-offs. Senior management made the selection.
   - title: Project management & delivery
-    description: Served as Project Manager and Scrum Master for a 12-month CSRD reporting workstream, leading an 11-person team in Belgium. Estimated development costs and planned staffing and resource allocation across workstreams.
+    description: As Project Manager and Scrum Master, I led the 12-month CSRD reporting workstream. I estimated development costs, planned staffing and allocated resources across workstreams.
     emphasis: Project Manager and Scrum Master
+  - title: Technology assessment & selection
+    evaluation: true
+    description: Assessed three shortlisted ESG platforms through vendor demonstrations using six business and technology criteria. Ranked the options and documented the trade-offs to inform the selection.
   - title: Executive alignment & implementation
     description: Briefed senior management quarterly on technology choices, budget constraints and cross-border legal requirements. Co-developed the application with the client's IT team, mapping ESRS requirements to reporting data points.
   outcome:
     value: ~200-page
     label: sustainability report that successfully passed external limited assurance
-    note: Standardised templates and evidence collection helped 31 entities across 30+ countries report consistently.
+    note: All 31 reporting entities used a common process for submitting sustainability data and supporting evidence.
 tags:
 - Programme Leadership
 - CSRD

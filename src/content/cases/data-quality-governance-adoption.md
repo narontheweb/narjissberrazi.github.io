@@ -7,12 +7,12 @@ preview:
   value: ~€11M
   label: estimated annualised impact
   facts:
-  - Identified 40 of roughly 300 issues across eight data domains that accounted for 80% of estimated losses.
+  - Grouped roughly 300 issues across eight data domains by type. Prioritised 40 that together covered about 80% of the remediation work.
 story:
   challenge: With roughly 300 data quality issues across eight domains, the bank had to decide which posed the greatest risk and who should resolve them. It also needed to demonstrate how it tracked and escalated issues under BCBS 239 and RDARR.
   actions:
   - title: Quantitative analysis & prioritisation
-    description: Modelled losses from manual work and potential regulatory fines. The 40 issues I prioritised accounted for 80% of estimated losses. The remaining issues accounted for 20%.
+    description: I grouped recurring issues by type across eight domains so teams could address the same problem in customer and loan data together. This let us focus on 40 of roughly 300 issues and cover about 80% of the remediation work.
   - title: Governance & implementation
     description: Defined governance councils and responsibilities, redesigned the Jira process for tracking issues and implemented Collibra workflows. Trained 90 Data Owners, Stewards and Custodians.
   - title: Executive reporting

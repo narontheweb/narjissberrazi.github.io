@@ -11,10 +11,10 @@ const { story } = data;
     <section class="story-challenge"><h4>The Challenge</h4><p>{story.challenge ?? data.context}</p>
     </section>
     <section class="story-contribution"><h4>My Contribution</h4>
-      <dl class="story-actions">{story.actions.map((action,index)=><div><dt>{action.title}</dt><dd>
+      <dl class="story-actions">{story.actions.map(action=><div><dt>{action.title}</dt><dd>
         {action.emphasis ? action.description.split(action.emphasis).map((part,i) =>
           <>{i > 0 && <strong>{action.emphasis}</strong>}{part}</>) : action.description}
-        {id === 'csrd-transformation' && index === 0 && <ProjectVisual composition="international" preview={data.preview} evaluation />}
+        {action.evaluation && <ProjectVisual composition="international" preview={data.preview} evaluation />}
       </dd></div>)}</dl>
     </section>
     <section class="story-outcome"><h4>The Outcome</h4>
